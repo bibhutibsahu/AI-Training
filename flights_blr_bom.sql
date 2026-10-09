@@ -1,0 +1,1 @@
+SELECT * FROM flights WHERE origin_city = 'Bangalore' AND destination_city = 'Mumbai';

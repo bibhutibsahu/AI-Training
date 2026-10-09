@@ -1,0 +1,6 @@
+secrete.txt
+.DS_Store
+__pycache__/
+.env
+message_history.json
+usage_log.csv

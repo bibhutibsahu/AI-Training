@@ -1,0 +1,25 @@
+policy_id,airline,fare_type,cancellation_window,hours_before_min,hours_before_max,cancellation_fee_inr,refund_type,free_date_change,date_change_fee_inr
+CP001,SkyIndia,Saver,More than 72 hrs before,72,9999,3000,Fare minus fee,No,2250
+CP002,SkyIndia,Saver,24 to 72 hrs before,24,72,3500,Fare minus fee,No,2250
+CP003,SkyIndia,Saver,Less than 24 hrs before,2,24,4000,Fare minus fee,No,2250
+CP004,SkyIndia,Saver,Less than 2 hrs / No-show,0,2,Full fare,Taxes only,No,2250
+CP005,SkyIndia,Flexi,More than 72 hrs before,72,9999,0,Full refund,Yes,0
+CP006,SkyIndia,Flexi,24 to 72 hrs before,24,72,1500,Fare minus fee,Yes,0
+CP007,SkyIndia,Flexi,Less than 24 hrs before,2,24,2500,Fare minus fee,No,1000
+CP008,SkyIndia,Flexi,Less than 2 hrs / No-show,0,2,Full fare,Taxes only,No,1000
+CP009,BlueWings,Saver,More than 72 hrs before,72,9999,3000,Fare minus fee,No,2250
+CP010,BlueWings,Saver,24 to 72 hrs before,24,72,3500,Fare minus fee,No,2250
+CP011,BlueWings,Saver,Less than 24 hrs before,2,24,4000,Fare minus fee,No,2250
+CP012,BlueWings,Saver,Less than 2 hrs / No-show,0,2,Full fare,Taxes only,No,2250
+CP013,BlueWings,Flexi,More than 72 hrs before,72,9999,0,Full refund,Yes,0
+CP014,BlueWings,Flexi,24 to 72 hrs before,24,72,1500,Fare minus fee,Yes,0
+CP015,BlueWings,Flexi,Less than 24 hrs before,2,24,2500,Fare minus fee,No,1000
+CP016,BlueWings,Flexi,Less than 2 hrs / No-show,0,2,Full fare,Taxes only,No,1000
+CP017,AirVista,Saver,More than 72 hrs before,72,9999,3000,Fare minus fee,No,2250
+CP018,AirVista,Saver,24 to 72 hrs before,24,72,3500,Fare minus fee,No,2250
+CP019,AirVista,Saver,Less than 24 hrs before,2,24,4000,Fare minus fee,No,2250
+CP020,AirVista,Saver,Less than 2 hrs / No-show,0,2,Full fare,Taxes only,No,2250
+CP021,AirVista,Flexi,More than 72 hrs before,72,9999,0,Full refund,Yes,0
+CP022,AirVista,Flexi,24 to 72 hrs before,24,72,1500,Fare minus fee,Yes,0
+CP023,AirVista,Flexi,Less than 24 hrs before,2,24,2500,Fare minus fee,No,1000
+CP024,AirVista,Flexi,Less than 2 hrs / No-show,0,2,Full fare,Taxes only,No,1000

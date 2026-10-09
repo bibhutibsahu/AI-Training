@@ -1,0 +1,101 @@
+customer_id,customer_name,age_group,city_zone,registration_date,acquisition_channel,customer_segment,membership_status,lifetime_order_count,average_basket_value,repeat_order_frequency,discount_sensitivity
+CUST001,Customer_1,25-34,Zone East,2023-10-09,Organic,Loyal,Active,80,383,High,Low
+CUST002,Customer_2,18-24,Zone East,2023-07-01,Organic,Frequent,Active,30,357,Medium,Medium
+CUST003,Customer_3,25-34,Zone North,2024-01-07,Paid Ads,Occasional,Inactive,7,637,Medium,Medium
+CUST004,Customer_4,18-24,Zone West,2024-04-14,Paid Ads,Occasional,Inactive,7,781,Medium,Medium
+CUST005,Customer_5,18-24,Zone South,2024-04-15,Referrals,Loyal,Active,78,336,High,Medium
+CUST006,Customer_6,35-44,Zone West,2025-11-23,Organic,High-Value,Active,19,599,Medium,Low
+CUST007,Customer_7,25-34,Zone South,2025-10-23,Referrals,High-Value,Active,18,859,Medium,Medium
+CUST008,Customer_8,35-44,Zone North,2024-08-02,Organic,Occasional,Inactive,5,420,Low,Low
+CUST009,Customer_9,45+,Zone West,2023-11-15,Social Media,Frequent,Active,29,303,Medium,Low
+CUST010,Customer_10,45+,Zone East,2024-11-19,Social Media,Occasional,Inactive,4,0,Low,Medium
+CUST011,Customer_11,45+,Zone East,2025-02-09,Social Media,Occasional,Inactive,5,885,Low,Low
+CUST012,Customer_12,45+,Zone South,2023-09-27,Referrals,Loyal,Active,79,527,High,Low
+CUST013,Customer_13,18-24,Zone South,2025-07-13,Social Media,Frequent,Active,31,385,Medium,Medium
+CUST014,Customer_14,45+,Zone West,2024-06-25,Organic,Frequent,Active,31,362,Medium,Low
+CUST015,Customer_15,35-44,Zone East,2023-10-01,Referrals,Loyal,Active,79,249,High,Low
+CUST016,Customer_16,35-44,Zone South,2026-01-06,Social Media,Discount-Sensitive,Inactive,12,261,Medium,High
+CUST017,Customer_17,35-44,Zone North,2025-11-08,Social Media,Frequent,Active,29,598,Medium,Low
+CUST018,Customer_18,18-24,Zone West,2024-11-25,Referrals,Frequent,Active,29,255,Medium,Medium
+CUST019,Customer_19,25-34,Zone East,2024-11-10,Organic,Discount-Sensitive,Inactive,11,244,Medium,High
+CUST020,Customer_20,25-34,Zone East,2026-05-09,Referrals,New,Inactive,4,211,Medium,Low
+CUST021,Customer_21,25-34,Zone North,2024-08-04,Referrals,Occasional,Inactive,6,486,Low,Medium
+CUST022,Customer_22,18-24,Zone East,2024-09-05,Organic,Frequent,Active,30,500,Medium,Low
+CUST023,Customer_23,18-24,Zone East,2023-08-12,Organic,Frequent,Inactive,28,441,Medium,Low
+CUST024,Customer_24,45+,Zone East,2025-04-16,Social Media,Frequent,Inactive,31,586,Medium,Medium
+CUST025,Customer_25,25-34,Zone East,2025-02-20,Referrals,Occasional,Inactive,9,305,Medium,Medium
+CUST026,Customer_26,18-24,Zone North,2025-11-01,Organic,Frequent,Active,31,245,Medium,Medium
+CUST027,Customer_27,25-34,Zone East,2024-02-10,Referrals,High-Value,Active,18,1107,Medium,Low
+CUST028,Customer_28,45+,Zone North,2024-03-18,Organic,Occasional,Inactive,7,462,Medium,Low
+CUST029,Customer_29,18-24,Zone South,2023-01-16,Social Media,Loyal,Active,76,418,Medium,Medium
+CUST030,Customer_30,25-34,Zone West,2023-07-31,Referrals,Frequent,Active,37,433,High,Medium
+CUST031,Customer_31,25-34,Zone East,2024-06-07,Organic,Occasional,Inactive,4,0,Low,Low
+CUST032,Customer_32,45+,Zone West,2023-02-21,Social Media,Loyal,Active,78,393,High,Low
+CUST033,Customer_33,18-24,Zone North,2025-09-01,Social Media,Discount-Sensitive,Inactive,10,542,Low,High
+CUST034,Customer_34,18-24,Zone North,2024-02-08,Referrals,Frequent,Active,30,693,Medium,Medium
+CUST035,Customer_35,35-44,Zone East,2025-11-16,Referrals,Discount-Sensitive,Inactive,14,562,Medium,High
+CUST036,Customer_36,35-44,Zone South,2026-06-28,Organic,New,Inactive,2,592,Low,Low
+CUST037,Customer_37,18-24,Zone West,2023-09-11,Paid Ads,Frequent,Active,33,402,High,Medium
+CUST038,Customer_38,35-44,Zone East,2024-09-07,Referrals,Discount-Sensitive,Inactive,11,260,Medium,High
+CUST039,Customer_39,18-24,Zone North,2025-02-16,Paid Ads,High-Value,Inactive,17,1182,Low,Low
+CUST040,Customer_40,18-24,Zone South,2024-09-27,Social Media,Discount-Sensitive,Inactive,10,432,Low,High
+CUST041,Customer_41,35-44,Zone East,2026-01-04,Paid Ads,Occasional,Inactive,4,0,Low,Medium
+CUST042,Customer_42,45+,Zone North,2024-04-04,Organic,Occasional,Inactive,7,320,Medium,Low
+CUST043,Customer_43,35-44,Zone East,2025-10-14,Referrals,Occasional,Inactive,6,152,Low,Medium
+CUST044,Customer_44,25-34,Zone West,2023-08-17,Paid Ads,Frequent,Active,31,447,Medium,Low
+CUST045,Customer_45,35-44,Zone South,2024-04-11,Organic,Frequent,Inactive,32,656,High,Low
+CUST046,Customer_46,45+,Zone South,2023-12-29,Social Media,Loyal,Inactive,78,404,High,Low
+CUST047,Customer_47,45+,Zone East,2024-06-30,Paid Ads,Discount-Sensitive,Inactive,10,198,Low,High
+CUST048,Customer_48,25-34,Zone East,2025-08-30,Organic,High-Value,Active,21,1001,Medium,Low
+CUST049,Customer_49,45+,Zone East,2024-07-23,Social Media,Discount-Sensitive,Inactive,8,0,Low,High
+CUST050,Customer_50,35-44,Zone East,2025-02-12,Organic,Occasional,Inactive,7,472,Medium,Medium
+CUST051,Customer_51,35-44,Zone South,2025-11-26,Organic,Occasional,Inactive,5,368,Low,Medium
+CUST052,Customer_52,18-24,Zone West,2024-02-09,Paid Ads,Occasional,Inactive,5,1026,Low,Medium
+CUST053,Customer_53,45+,Zone South,2023-09-27,Social Media,Frequent,Active,33,387,High,Medium
+CUST054,Customer_54,45+,Zone East,2026-06-16,Paid Ads,New,Inactive,2,360,Low,Medium
+CUST055,Customer_55,35-44,Zone North,2023-11-04,Paid Ads,Loyal,Active,79,693,High,Medium
+CUST056,Customer_56,45+,Zone North,2024-08-04,Social Media,Frequent,Active,37,445,High,Medium
+CUST057,Customer_57,35-44,Zone East,2024-04-07,Paid Ads,Frequent,Active,30,538,Medium,Medium
+CUST058,Customer_58,25-34,Zone North,2024-04-29,Paid Ads,Loyal,Active,80,612,High,Medium
+CUST059,Customer_59,25-34,Zone North,2026-06-09,Social Media,New,Inactive,0,0,Low,Low
+CUST060,Customer_60,45+,Zone West,2026-05-10,Social Media,New,Inactive,0,0,Low,Medium
+CUST061,Customer_61,18-24,Zone South,2023-10-30,Organic,Frequent,Inactive,29,428,Medium,Low
+CUST062,Customer_62,25-34,Zone South,2024-02-21,Organic,Occasional,Inactive,6,1064,Low,Medium
+CUST063,Customer_63,35-44,Zone South,2026-07-07,Referrals,New,Inactive,1,860,Low,Medium
+CUST064,Customer_64,25-34,Zone North,2024-08-30,Referrals,High-Value,Active,18,571,Medium,Low
+CUST065,Customer_65,45+,Zone North,2025-07-24,Paid Ads,High-Value,Active,19,638,Medium,Medium
+CUST066,Customer_66,18-24,Zone East,2024-11-23,Social Media,Occasional,Inactive,7,293,Medium,Medium
+CUST067,Customer_67,45+,Zone West,2023-03-07,Referrals,Loyal,Active,77,506,High,Low
+CUST068,Customer_68,18-24,Zone South,2025-07-28,Referrals,High-Value,Active,20,757,Medium,Medium
+CUST069,Customer_69,25-34,Zone West,2025-03-05,Paid Ads,Occasional,Inactive,7,234,Medium,Medium
+CUST070,Customer_70,45+,Zone North,2024-05-10,Referrals,Frequent,Inactive,34,394,High,Low
+CUST071,Customer_71,18-24,Zone East,2025-07-31,Referrals,Discount-Sensitive,Inactive,10,148,Low,High
+CUST072,Customer_72,18-24,Zone East,2026-05-24,Paid Ads,New,Inactive,1,840,Low,Low
+CUST073,Customer_73,45+,Zone East,2025-07-19,Referrals,Frequent,Active,28,316,Medium,Low
+CUST074,Customer_74,18-24,Zone South,2024-12-04,Paid Ads,Frequent,Active,30,449,Medium,Low
+CUST075,Customer_75,18-24,Zone South,2025-07-12,Social Media,High-Value,Inactive,18,624,Medium,Low
+CUST076,Customer_76,18-24,Zone West,2025-11-16,Social Media,Occasional,Inactive,6,745,Low,Medium
+CUST077,Customer_77,18-24,Zone North,2023-06-21,Social Media,Loyal,Inactive,77,592,High,Low
+CUST078,Customer_78,45+,Zone West,2025-01-10,Social Media,Frequent,Active,28,954,Medium,Low
+CUST079,Customer_79,18-24,Zone East,2026-05-16,Referrals,New,Inactive,3,287,Medium,Medium
+CUST080,Customer_80,45+,Zone North,2026-05-02,Organic,New,Inactive,0,0,Low,Medium
+CUST081,Customer_81,25-34,Zone West,2025-04-15,Paid Ads,Discount-Sensitive,Inactive,9,1203,Low,High
+CUST082,Customer_82,45+,Zone West,2024-05-10,Paid Ads,Loyal,Active,77,317,High,Low
+CUST083,Customer_83,45+,Zone East,2024-03-12,Referrals,High-Value,Active,15,0,Low,Medium
+CUST084,Customer_84,25-34,Zone West,2024-11-28,Paid Ads,Occasional,Inactive,5,980,Low,Medium
+CUST085,Customer_85,18-24,Zone West,2025-07-23,Social Media,Occasional,Inactive,5,1253,Low,Low
+CUST086,Customer_86,25-34,Zone North,2025-05-15,Referrals,Occasional,Inactive,5,35,Low,Medium
+CUST087,Customer_87,25-34,Zone West,2024-03-28,Social Media,High-Value,Active,18,919,Medium,Medium
+CUST088,Customer_88,45+,Zone South,2024-05-18,Paid Ads,Frequent,Active,34,419,High,Medium
+CUST089,Customer_89,18-24,Zone North,2024-08-24,Paid Ads,Occasional,Inactive,5,524,Low,Low
+CUST090,Customer_90,25-34,Zone North,2023-07-16,Paid Ads,Loyal,Inactive,77,293,High,Medium
+CUST091,Customer_91,35-44,Zone East,2024-07-17,Social Media,Discount-Sensitive,Inactive,12,397,Medium,High
+CUST092,Customer_92,18-24,Zone South,2024-10-07,Paid Ads,Occasional,Inactive,5,299,Low,Low
+CUST093,Customer_93,18-24,Zone West,2023-04-16,Referrals,Loyal,Active,76,281,Medium,Medium
+CUST094,Customer_94,45+,Zone East,2024-09-15,Organic,Occasional,Inactive,6,448,Low,Medium
+CUST095,Customer_95,18-24,Zone East,2025-03-06,Paid Ads,Frequent,Active,28,547,Medium,Low
+CUST096,Customer_96,45+,Zone West,2026-05-29,Referrals,New,Inactive,2,438,Low,Medium
+CUST097,Customer_97,18-24,Zone North,2024-11-08,Organic,Discount-Sensitive,Inactive,12,284,Medium,High
+CUST098,Customer_98,25-34,Zone East,2025-10-02,Organic,Discount-Sensitive,Inactive,11,458,Medium,High
+CUST099,Customer_99,18-24,Zone East,2025-07-19,Referrals,Occasional,Inactive,6,405,Low,Medium
+CUST100,Customer_100,18-24,Zone East,2023-10-26,Paid Ads,Loyal,Inactive,77,498,High,Medium

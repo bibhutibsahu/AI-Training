@@ -1,0 +1,21 @@
+discount_id,campaign_name,discount_type,discount_value,maximum_discount,minimum_order_value,eligible_customer_segment,eligible_category,funding_source,campaign_start_date,campaign_end_date,campaign_objective
+DISC001,Campaign_1,Percentage,30,75,499,Discount-Sensitive,Beverages,Brand-funded,2026-07-18,2026-08-08,AOV Increase
+DISC002,Campaign_2,Percentage,30,75,199,All,All,Platform-funded,2026-07-19,2026-08-21,AOV Increase
+DISC003,Campaign_3,Free Delivery,25,25,299,Loyal,All,Brand-funded,2026-08-26,2026-09-28,AOV Increase
+DISC004,Campaign_4,Flat,50,50,499,Loyal,Snacks,Platform-funded,2026-08-18,2026-09-03,Retention
+DISC005,Campaign_5,Free Delivery,25,25,499,New,All,Platform-funded,2026-07-26,2026-08-23,AOV Increase
+DISC006,Campaign_6,Free Delivery,25,25,99,Discount-Sensitive,Dairy,Shared-funded,2026-08-29,2026-09-14,Acquisition
+DISC007,Campaign_7,Flat,100,100,299,All,Personal Care,Shared-funded,2026-08-10,2026-09-24,Acquisition
+DISC008,Campaign_8,Flat,50,50,299,New,All,Platform-funded,2026-08-06,2026-09-10,Retention
+DISC009,Campaign_9,Free Delivery,25,25,299,Discount-Sensitive,Personal Care,Shared-funded,2026-08-17,2026-09-02,Retention
+DISC010,Campaign_10,Percentage,15,100,99,Loyal,Staples,Platform-funded,2026-07-26,2026-09-07,Retention
+DISC011,Campaign_11,Percentage,10,100,399,All,Beverages,Brand-funded,2026-08-17,2026-09-08,Retention
+DISC012,Campaign_12,Flat,75,75,99,Discount-Sensitive,Beverages,Shared-funded,2026-06-30,2026-07-24,Retention
+DISC013,Campaign_13,Free Delivery,25,25,499,Loyal,All,Platform-funded,2026-06-16,2026-07-07,Retention
+DISC014,Campaign_14,Percentage,30,75,299,Frequent,Dairy,Brand-funded,2026-08-17,2026-09-30,Retention
+DISC015,Campaign_15,Percentage,20,75,199,Frequent,Staples,Shared-funded,2026-08-03,2026-08-25,Acquisition
+DISC016,Campaign_16,Flat,75,75,499,New,All,Brand-funded,2026-07-28,2026-08-30,AOV Increase
+DISC017,Campaign_17,Free Delivery,25,25,199,Loyal,Staples,Brand-funded,2026-08-16,2026-09-21,Retention
+DISC018,Campaign_18,Free Delivery,25,25,399,Loyal,Fruits & Vegetables,Platform-funded,2026-08-23,2026-09-21,AOV Increase
+DISC019,Campaign_19,Flat,30,30,99,New,Snacks,Shared-funded,2026-08-06,2026-09-13,Retention
+DISC020,Campaign_20,Free Delivery,25,25,399,All,Bakery,Shared-funded,2026-07-04,2026-08-08,Acquisition

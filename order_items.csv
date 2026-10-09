@@ -1,0 +1,1264 @@
+order_item_id,order_id,product_id,product_name,product_category,category_importance,quantity,unit_selling_price,unit_purchase_cost,brand_funding_per_unit,wastage_cost,stockout_flag
+ITEM00001,ORD0001,PROD018,Cola 750ml,Beverages,Discretionary,1,45,32,0,0,False
+ITEM00002,ORD0002,PROD003,Paneer 200g,Dairy,Important,2,95,76,0,0,False
+ITEM00003,ORD0002,PROD002,Curd 400g,Dairy,Essential,3,45,37,0,2,False
+ITEM00004,ORD0003,PROD013,Bread,Bakery,Essential,1,50,38,0,0,False
+ITEM00005,ORD0003,PROD005,Banana 1 dozen,Fruits & Vegetables,Essential,1,60,42,1,0,False
+ITEM00006,ORD0003,PROD008,Tomato 1kg,Fruits & Vegetables,Essential,2,35,25,1,1,False
+ITEM00007,ORD0004,PROD005,Banana 1 dozen,Fruits & Vegetables,Essential,1,60,42,1,2,False
+ITEM00008,ORD0004,PROD010,Atta 5kg,Staples,Essential,1,280,245,0,0,False
+ITEM00009,ORD0004,PROD013,Bread,Bakery,Essential,1,50,38,2,0,False
+ITEM00010,ORD0005,PROD009,Rice 5kg,Staples,Essential,1,420,365,0,0,False
+ITEM00011,ORD0005,PROD007,Onion 1kg,Fruits & Vegetables,Essential,1,40,30,3,0,False
+ITEM00012,ORD0005,PROD006,Apple 1kg,Fruits & Vegetables,Important,1,180,135,0,0,False
+ITEM00013,ORD0006,PROD020,Cold Coffee,Beverages,Premium/non-essential,1,90,60,1,0,False
+ITEM00014,ORD0006,PROD011,Toor Dal 1kg,Staples,Important,2,160,136,2,0,False
+ITEM00015,ORD0006,PROD013,Bread,Bakery,Essential,1,50,38,0,0,False
+ITEM00016,ORD0006,PROD018,Cola 750ml,Beverages,Discretionary,1,45,32,0,0,False
+ITEM00017,ORD0006,PROD002,Curd 400g,Dairy,Essential,2,45,37,0,1,False
+ITEM00018,ORD0007,PROD008,Tomato 1kg,Fruits & Vegetables,Essential,1,35,25,0,0,False
+ITEM00019,ORD0007,PROD016,Namkeen 400g,Snacks,Discretionary,1,110,80,0,0,False
+ITEM00020,ORD0007,PROD017,Dark Chocolate,Snacks,Premium/non-essential,1,199,140,3,0,False
+ITEM00021,ORD0007,PROD023,Toothpaste,Personal Care,Essential,1,110,85,0,0,False
+ITEM00022,ORD0007,PROD001,Milk 1L,Dairy,Essential,1,68,58,0,2,False
+ITEM00023,ORD0007,PROD013,Bread,Bakery,Essential,3,50,38,2,0,False
+ITEM00024,ORD0007,PROD014,Cookies,Bakery,Discretionary,1,40,28,0,0,False
+ITEM00025,ORD0007,PROD009,Rice 5kg,Staples,Essential,2,420,365,3,0,False
+ITEM00026,ORD0008,PROD007,Onion 1kg,Fruits & Vegetables,Essential,1,40,30,1,0,False
+ITEM00027,ORD0008,PROD003,Paneer 200g,Dairy,Important,1,95,76,0,0,False
+ITEM00028,ORD0009,PROD015,Chips,Snacks,Discretionary,2,30,20,0,0,False
+ITEM00029,ORD0009,PROD016,Namkeen 400g,Snacks,Discretionary,1,110,80,3,0,False
+ITEM00030,ORD0009,PROD002,Curd 400g,Dairy,Essential,1,45,37,0,0,False
+ITEM00031,ORD0009,PROD008,Tomato 1kg,Fruits & Vegetables,Essential,2,35,25,0,0,False
+ITEM00032,ORD0009,PROD007,Onion 1kg,Fruits & Vegetables,Essential,1,40,30,1,0,False
+ITEM00033,ORD0010,PROD002,Curd 400g,Dairy,Essential,1,45,37,1,0,False
+ITEM00034,ORD0010,PROD001,Milk 1L,Dairy,Essential,1,68,58,1,0,False
+ITEM00035,ORD0010,PROD008,Tomato 1kg,Fruits & Vegetables,Essential,1,35,25,1,1,False
+ITEM00036,ORD0011,PROD017,Dark Chocolate,Snacks,Premium/non-essential,1,199,140,0,0,True
+ITEM00037,ORD0011,PROD015,Chips,Snacks,Discretionary,1,30,20,0,0,False
+ITEM00038,ORD0011,PROD008,Tomato 1kg,Fruits & Vegetables,Essential,2,35,25,2,0,False
+ITEM00039,ORD0012,PROD005,Banana 1 dozen,Fruits & Vegetables,Essential,1,60,42,3,0,False
+ITEM00040,ORD0012,PROD001,Milk 1L,Dairy,Essential,1,68,58,2,1,False
+ITEM00041,ORD0012,PROD007,Onion 1kg,Fruits & Vegetables,Essential,3,40,30,2,0,False
+ITEM00042,ORD0012,PROD011,Toor Dal 1kg,Staples,Important,1,160,136,3,0,False
+ITEM00043,ORD0013,PROD006,Apple 1kg,Fruits & Vegetables,Important,2,180,135,3,0,False
+ITEM00044,ORD0013,PROD013,Bread,Bakery,Essential,1,50,38,0,0,False
+ITEM00045,ORD0014,PROD007,Onion 1kg,Fruits & Vegetables,Essential,1,40,30,0,0,False
+ITEM00046,ORD0014,PROD015,Chips,Snacks,Discretionary,2,30,20,1,0,False
+ITEM00047,ORD0014,PROD018,Cola 750ml,Beverages,Discretionary,1,45,32,3,0,False
+ITEM00048,ORD0014,PROD006,Apple 1kg,Fruits & Vegetables,Important,3,180,135,2,0,False
+ITEM00049,ORD0015,PROD002,Curd 400g,Dairy,Essential,1,45,37,1,0,False
+ITEM00050,ORD0015,PROD008,Tomato 1kg,Fruits & Vegetables,Essential,2,35,25,0,0,False
+ITEM00051,ORD0015,PROD014,Cookies,Bakery,Discretionary,1,40,28,2,2,False
+ITEM00052,ORD0015,PROD019,Orange Juice 1L,Beverages,Important,3,130,98,0,0,False
+ITEM00053,ORD0016,PROD002,Curd 400g,Dairy,Essential,1,45,37,0,2,False
+ITEM00054,ORD0017,PROD008,Tomato 1kg,Fruits & Vegetables,Essential,1,35,25,0,1,False
+ITEM00055,ORD0017,PROD002,Curd 400g,Dairy,Essential,2,45,37,0,2,False
+ITEM00056,ORD0017,PROD018,Cola 750ml,Beverages,Discretionary,2,45,32,0,0,False
+ITEM00057,ORD0017,PROD019,Orange Juice 1L,Beverages,Important,1,130,98,0,0,False
+ITEM00058,ORD0017,PROD001,Milk 1L,Dairy,Essential,2,68,58,0,0,True
+ITEM00059,ORD0017,PROD013,Bread,Bakery,Essential,1,50,38,0,0,False
+ITEM00060,ORD0017,PROD006,Apple 1kg,Fruits & Vegetables,Important,1,180,135,2,0,False
+ITEM00061,ORD0018,PROD015,Chips,Snacks,Discretionary,3,30,20,0,0,False
+ITEM00062,ORD0018,PROD013,Bread,Bakery,Essential,1,50,38,0,0,False
+ITEM00063,ORD0018,PROD003,Paneer 200g,Dairy,Important,3,95,76,0,0,False
+ITEM00064,ORD0018,PROD022,Shampoo 340ml,Personal Care,Important,1,320,245,0,0,False
+ITEM00065,ORD0018,PROD008,Tomato 1kg,Fruits & Vegetables,Essential,1,35,25,3,1,False
+ITEM00066,ORD0019,PROD001,Milk 1L,Dairy,Essential,1,68,58,2,2,True
+ITEM00067,ORD0019,PROD021,Soap (pack of 4),Personal Care,Important,2,160,120,2,0,False
+ITEM00068,ORD0019,PROD015,Chips,Snacks,Discretionary,3,30,20,1,0,False
+ITEM00069,ORD0019,PROD005,Banana 1 dozen,Fruits & Vegetables,Essential,2,60,42,1,0,False
+ITEM00070,ORD0019,PROD003,Paneer 200g,Dairy,Important,2,95,76,0,0,False
+ITEM00071,ORD0020,PROD005,Banana 1 dozen,Fruits & Vegetables,Essential,1,60,42,0,0,False
+ITEM00072,ORD0020,PROD001,Milk 1L,Dairy,Essential,3,68,58,3,0,False
+ITEM00073,ORD0020,PROD007,Onion 1kg,Fruits & Vegetables,Essential,1,40,30,2,0,False
+ITEM00074,ORD0021,PROD008,Tomato 1kg,Fruits & Vegetables,Essential,2,35,25,0,0,False
+ITEM00075,ORD0021,PROD010,Atta 5kg,Staples,Essential,1,280,245,0,0,False
+ITEM00076,ORD0021,PROD018,Cola 750ml,Beverages,Discretionary,1,45,32,1,0,False
+ITEM00077,ORD0021,PROD014,Cookies,Bakery,Discretionary,2,40,28,0,1,False
+ITEM00078,ORD0022,PROD008,Tomato 1kg,Fruits & Vegetables,Essential,1,35,25,0,1,False
+ITEM00079,ORD0022,PROD012,Sunflower Oil 1L,Staples,Important,1,150,128,2,0,False
+ITEM00080,ORD0023,PROD015,Chips,Snacks,Discretionary,1,30,20,1,0,False
+ITEM00081,ORD0023,PROD014,Cookies,Bakery,Discretionary,2,40,28,2,1,False
+ITEM00082,ORD0023,PROD013,Bread,Bakery,Essential,1,50,38,1,0,False
+ITEM00083,ORD0024,PROD015,Chips,Snacks,Discretionary,1,30,20,0,0,False
+ITEM00084,ORD0024,PROD020,Cold Coffee,Beverages,Premium/non-essential,1,90,60,1,0,False
+ITEM00085,ORD0024,PROD018,Cola 750ml,Beverages,Discretionary,1,45,32,2,0,False
+ITEM00086,ORD0024,PROD001,Milk 1L,Dairy,Essential,1,68,58,3,2,False
+ITEM00087,ORD0024,PROD002,Curd 400g,Dairy,Essential,2,45,37,2,0,False
+ITEM00088,ORD0025,PROD014,Cookies,Bakery,Discretionary,1,40,28,0,0,False
+ITEM00089,ORD0025,PROD005,Banana 1 dozen,Fruits & Vegetables,Essential,3,60,42,0,0,False
+ITEM00090,ORD0025,PROD011,Toor Dal 1kg,Staples,Important,2,160,136,3,0,False
+ITEM00091,ORD0025,PROD010,Atta 5kg,Staples,Essential,1,280,245,2,0,False
+ITEM00092,ORD0025,PROD019,Orange Juice 1L,Beverages,Important,1,130,98,0,0,False
+ITEM00093,ORD0025,PROD007,Onion 1kg,Fruits & Vegetables,Essential,1,40,30,2,0,False
+ITEM00094,ORD0026,PROD022,Shampoo 340ml,Personal Care,Important,1,320,245,0,0,False
+ITEM00095,ORD0026,PROD006,Apple 1kg,Fruits & Vegetables,Important,1,180,135,3,2,False
+ITEM00096,ORD0027,PROD018,Cola 750ml,Beverages,Discretionary,3,45,32,2,0,False
+ITEM00097,ORD0027,PROD001,Milk 1L,Dairy,Essential,2,68,58,0,1,False
+ITEM00098,ORD0027,PROD011,Toor Dal 1kg,Staples,Important,1,160,136,0,0,False
+ITEM00099,ORD0027,PROD023,Toothpaste,Personal Care,Essential,2,110,85,3,0,False
+ITEM00100,ORD0027,PROD005,Banana 1 dozen,Fruits & Vegetables,Essential,1,60,42,3,0,False
+ITEM00101,ORD0028,PROD008,Tomato 1kg,Fruits & Vegetables,Essential,1,35,25,2,2,False
+ITEM00102,ORD0028,PROD005,Banana 1 dozen,Fruits & Vegetables,Essential,1,60,42,0,2,False
+ITEM00103,ORD0029,PROD021,Soap (pack of 4),Personal Care,Important,1,160,120,2,0,False
+ITEM00104,ORD0029,PROD008,Tomato 1kg,Fruits & Vegetables,Essential,2,35,25,1,1,False
+ITEM00105,ORD0030,PROD010,Atta 5kg,Staples,Essential,2,280,245,1,0,False
+ITEM00106,ORD0030,PROD002,Curd 400g,Dairy,Essential,1,45,37,2,0,False
+ITEM00107,ORD0031,PROD004,Imported Cheese,Dairy,Premium/non-essential,1,450,340,1,0,False
+ITEM00108,ORD0032,PROD018,Cola 750ml,Beverages,Discretionary,1,45,32,3,0,False
+ITEM00109,ORD0032,PROD019,Orange Juice 1L,Beverages,Important,2,130,98,0,0,False
+ITEM00110,ORD0033,PROD017,Dark Chocolate,Snacks,Premium/non-essential,1,199,140,3,0,False
+ITEM00111,ORD0033,PROD005,Banana 1 dozen,Fruits & Vegetables,Essential,1,60,42,3,0,False
+ITEM00112,ORD0033,PROD007,Onion 1kg,Fruits & Vegetables,Essential,3,40,30,0,0,False
+ITEM00113,ORD0034,PROD011,Toor Dal 1kg,Staples,Important,3,160,136,2,0,False
+ITEM00114,ORD0034,PROD015,Chips,Snacks,Discretionary,1,30,20,0,0,False
+ITEM00115,ORD0034,PROD016,Namkeen 400g,Snacks,Discretionary,1,110,80,3,0,False
+ITEM00116,ORD0034,PROD005,Banana 1 dozen,Fruits & Vegetables,Essential,1,60,42,1,1,False
+ITEM00117,ORD0034,PROD018,Cola 750ml,Beverages,Discretionary,3,45,32,3,0,False
+ITEM00118,ORD0035,PROD008,Tomato 1kg,Fruits & Vegetables,Essential,1,35,25,1,0,False
+ITEM00119,ORD0036,PROD001,Milk 1L,Dairy,Essential,2,68,58,2,2,False
+ITEM00120,ORD0037,PROD007,Onion 1kg,Fruits & Vegetables,Essential,1,40,30,3,0,False
+ITEM00121,ORD0037,PROD005,Banana 1 dozen,Fruits & Vegetables,Essential,1,60,42,0,0,False
+ITEM00122,ORD0037,PROD006,Apple 1kg,Fruits & Vegetables,Important,1,180,135,0,2,False
+ITEM00123,ORD0037,PROD008,Tomato 1kg,Fruits & Vegetables,Essential,1,35,25,2,1,False
+ITEM00124,ORD0037,PROD013,Bread,Bakery,Essential,1,50,38,0,0,False
+ITEM00125,ORD0037,PROD018,Cola 750ml,Beverages,Discretionary,1,45,32,0,0,False
+ITEM00126,ORD0038,PROD023,Toothpaste,Personal Care,Essential,2,110,85,0,0,False
+ITEM00127,ORD0038,PROD021,Soap (pack of 4),Personal Care,Important,1,160,120,3,0,False
+ITEM00128,ORD0038,PROD009,Rice 5kg,Staples,Essential,2,420,365,0,0,False
+ITEM00129,ORD0038,PROD017,Dark Chocolate,Snacks,Premium/non-essential,1,199,140,0,0,False
+ITEM00130,ORD0038,PROD001,Milk 1L,Dairy,Essential,2,68,58,2,0,False
+ITEM00131,ORD0039,PROD019,Orange Juice 1L,Beverages,Important,1,130,98,0,0,False
+ITEM00132,ORD0039,PROD001,Milk 1L,Dairy,Essential,1,68,58,0,0,False
+ITEM00133,ORD0039,PROD002,Curd 400g,Dairy,Essential,1,45,37,3,0,False
+ITEM00134,ORD0039,PROD003,Paneer 200g,Dairy,Important,2,95,76,0,2,False
+ITEM00135,ORD0040,PROD001,Milk 1L,Dairy,Essential,1,68,58,0,2,False
+ITEM00136,ORD0040,PROD009,Rice 5kg,Staples,Essential,2,420,365,2,0,False
+ITEM00137,ORD0040,PROD003,Paneer 200g,Dairy,Important,1,95,76,0,0,False
+ITEM00138,ORD0040,PROD018,Cola 750ml,Beverages,Discretionary,1,45,32,3,0,False
+ITEM00139,ORD0040,PROD008,Tomato 1kg,Fruits & Vegetables,Essential,3,35,25,0,0,False
+ITEM00140,ORD0041,PROD017,Dark Chocolate,Snacks,Premium/non-essential,3,199,140,1,0,False
+ITEM00141,ORD0041,PROD006,Apple 1kg,Fruits & Vegetables,Important,1,180,135,3,0,False
+ITEM00142,ORD0041,PROD015,Chips,Snacks,Discretionary,1,30,20,0,0,False
+ITEM00143,ORD0042,PROD007,Onion 1kg,Fruits & Vegetables,Essential,3,40,30,1,0,False
+ITEM00144,ORD0042,PROD001,Milk 1L,Dairy,Essential,1,68,58,0,0,False
+ITEM00145,ORD0043,PROD019,Orange Juice 1L,Beverages,Important,3,130,98,0,0,False
+ITEM00146,ORD0044,PROD013,Bread,Bakery,Essential,1,50,38,1,0,False
+ITEM00147,ORD0044,PROD008,Tomato 1kg,Fruits & Vegetables,Essential,1,35,25,0,0,False
+ITEM00148,ORD0044,PROD002,Curd 400g,Dairy,Essential,2,45,37,3,1,False
+ITEM00149,ORD0045,PROD015,Chips,Snacks,Discretionary,3,30,20,0,0,False
+ITEM00150,ORD0045,PROD007,Onion 1kg,Fruits & Vegetables,Essential,1,40,30,3,1,True
+ITEM00151,ORD0046,PROD007,Onion 1kg,Fruits & Vegetables,Essential,1,40,30,2,1,False
+ITEM00152,ORD0046,PROD008,Tomato 1kg,Fruits & Vegetables,Essential,2,35,25,1,1,True
+ITEM00153,ORD0046,PROD012,Sunflower Oil 1L,Staples,Important,3,150,128,3,0,False
+ITEM00154,ORD0047,PROD015,Chips,Snacks,Discretionary,1,30,20,0,0,False
+ITEM00155,ORD0047,PROD022,Shampoo 340ml,Personal Care,Important,1,320,245,3,0,False
+ITEM00156,ORD0048,PROD017,Dark Chocolate,Snacks,Premium/non-essential,2,199,140,0,0,False
+ITEM00157,ORD0049,PROD013,Bread,Bakery,Essential,3,50,38,0,0,False
+ITEM00158,ORD0049,PROD002,Curd 400g,Dairy,Essential,1,45,37,3,0,False
+ITEM00159,ORD0049,PROD023,Toothpaste,Personal Care,Essential,2,110,85,0,0,False
+ITEM00160,ORD0049,PROD005,Banana 1 dozen,Fruits & Vegetables,Essential,1,60,42,0,2,False
+ITEM00161,ORD0049,PROD010,Atta 5kg,Staples,Essential,1,280,245,3,0,False
+ITEM00162,ORD0050,PROD007,Onion 1kg,Fruits & Vegetables,Essential,1,40,30,0,2,False
+ITEM00163,ORD0051,PROD011,Toor Dal 1kg,Staples,Important,3,160,136,0,0,False
+ITEM00164,ORD0051,PROD008,Tomato 1kg,Fruits & Vegetables,Essential,1,35,25,0,0,False
+ITEM00165,ORD0051,PROD010,Atta 5kg,Staples,Essential,1,280,245,0,0,False
+ITEM00166,ORD0052,PROD004,Imported Cheese,Dairy,Premium/non-essential,1,450,340,1,1,False
+ITEM00167,ORD0052,PROD001,Milk 1L,Dairy,Essential,1,68,58,0,1,False
+ITEM00168,ORD0052,PROD005,Banana 1 dozen,Fruits & Vegetables,Essential,1,60,42,0,2,False
+ITEM00169,ORD0052,PROD015,Chips,Snacks,Discretionary,1,30,20,1,0,False
+ITEM00170,ORD0053,PROD016,Namkeen 400g,Snacks,Discretionary,1,110,80,3,0,False
+ITEM00171,ORD0053,PROD012,Sunflower Oil 1L,Staples,Important,1,150,128,2,0,False
+ITEM00172,ORD0054,PROD001,Milk 1L,Dairy,Essential,3,68,58,3,0,False
+ITEM00173,ORD0054,PROD022,Shampoo 340ml,Personal Care,Important,1,320,245,0,0,False
+ITEM00174,ORD0054,PROD015,Chips,Snacks,Discretionary,2,30,20,3,0,False
+ITEM00175,ORD0054,PROD020,Cold Coffee,Beverages,Premium/non-essential,1,90,60,3,0,False
+ITEM00176,ORD0055,PROD015,Chips,Snacks,Discretionary,2,30,20,3,0,False
+ITEM00177,ORD0056,PROD015,Chips,Snacks,Discretionary,1,30,20,0,0,False
+ITEM00178,ORD0056,PROD018,Cola 750ml,Beverages,Discretionary,1,45,32,1,0,False
+ITEM00179,ORD0056,PROD001,Milk 1L,Dairy,Essential,2,68,58,0,2,False
+ITEM00180,ORD0056,PROD013,Bread,Bakery,Essential,2,50,38,0,0,False
+ITEM00181,ORD0056,PROD017,Dark Chocolate,Snacks,Premium/non-essential,1,199,140,0,0,False
+ITEM00182,ORD0057,PROD009,Rice 5kg,Staples,Essential,2,420,365,3,0,False
+ITEM00183,ORD0057,PROD008,Tomato 1kg,Fruits & Vegetables,Essential,1,35,25,1,0,False
+ITEM00184,ORD0057,PROD001,Milk 1L,Dairy,Essential,1,68,58,0,0,False
+ITEM00185,ORD0057,PROD007,Onion 1kg,Fruits & Vegetables,Essential,1,40,30,0,2,False
+ITEM00186,ORD0057,PROD002,Curd 400g,Dairy,Essential,1,45,37,2,1,True
+ITEM00187,ORD0058,PROD022,Shampoo 340ml,Personal Care,Important,1,320,245,0,0,False
+ITEM00188,ORD0058,PROD006,Apple 1kg,Fruits & Vegetables,Important,1,180,135,2,1,False
+ITEM00189,ORD0059,PROD019,Orange Juice 1L,Beverages,Important,1,130,98,1,0,False
+ITEM00190,ORD0059,PROD021,Soap (pack of 4),Personal Care,Important,1,160,120,0,0,False
+ITEM00191,ORD0059,PROD009,Rice 5kg,Staples,Essential,3,420,365,0,0,False
+ITEM00192,ORD0060,PROD009,Rice 5kg,Staples,Essential,1,420,365,0,0,False
+ITEM00193,ORD0060,PROD007,Onion 1kg,Fruits & Vegetables,Essential,1,40,30,0,0,False
+ITEM00194,ORD0060,PROD014,Cookies,Bakery,Discretionary,1,40,28,3,2,False
+ITEM00195,ORD0060,PROD001,Milk 1L,Dairy,Essential,1,68,58,3,0,False
+ITEM00196,ORD0060,PROD010,Atta 5kg,Staples,Essential,2,280,245,0,0,False
+ITEM00197,ORD0061,PROD007,Onion 1kg,Fruits & Vegetables,Essential,1,40,30,0,0,False
+ITEM00198,ORD0061,PROD009,Rice 5kg,Staples,Essential,2,420,365,3,0,False
+ITEM00199,ORD0061,PROD016,Namkeen 400g,Snacks,Discretionary,2,110,80,0,0,False
+ITEM00200,ORD0062,PROD011,Toor Dal 1kg,Staples,Important,2,160,136,0,0,False
+ITEM00201,ORD0063,PROD006,Apple 1kg,Fruits & Vegetables,Important,1,180,135,0,1,False
+ITEM00202,ORD0063,PROD007,Onion 1kg,Fruits & Vegetables,Essential,1,40,30,0,0,False
+ITEM00203,ORD0063,PROD014,Cookies,Bakery,Discretionary,1,40,28,0,0,False
+ITEM00204,ORD0064,PROD015,Chips,Snacks,Discretionary,2,30,20,0,0,False
+ITEM00205,ORD0064,PROD003,Paneer 200g,Dairy,Important,3,95,76,0,0,False
+ITEM00206,ORD0064,PROD019,Orange Juice 1L,Beverages,Important,1,130,98,3,0,False
+ITEM00207,ORD0065,PROD005,Banana 1 dozen,Fruits & Vegetables,Essential,1,60,42,0,1,False
+ITEM00208,ORD0066,PROD006,Apple 1kg,Fruits & Vegetables,Important,2,180,135,3,0,False
+ITEM00209,ORD0066,PROD016,Namkeen 400g,Snacks,Discretionary,1,110,80,0,0,False
+ITEM00210,ORD0067,PROD018,Cola 750ml,Beverages,Discretionary,1,45,32,3,0,False
+ITEM00211,ORD0067,PROD001,Milk 1L,Dairy,Essential,1,68,58,0,0,False
+ITEM00212,ORD0067,PROD016,Namkeen 400g,Snacks,Discretionary,1,110,80,0,0,False
+ITEM00213,ORD0068,PROD015,Chips,Snacks,Discretionary,1,30,20,0,0,False
+ITEM00214,ORD0069,PROD019,Orange Juice 1L,Beverages,Important,2,130,98,0,0,False
+ITEM00215,ORD0070,PROD012,Sunflower Oil 1L,Staples,Important,1,150,128,3,0,False
+ITEM00216,ORD0071,PROD015,Chips,Snacks,Discretionary,1,30,20,0,0,True
+ITEM00217,ORD0071,PROD007,Onion 1kg,Fruits & Vegetables,Essential,1,40,30,0,0,False
+ITEM00218,ORD0071,PROD010,Atta 5kg,Staples,Essential,3,280,245,2,0,False
+ITEM00219,ORD0071,PROD008,Tomato 1kg,Fruits & Vegetables,Essential,1,35,25,0,0,False
+ITEM00220,ORD0071,PROD019,Orange Juice 1L,Beverages,Important,2,130,98,0,0,False
+ITEM00221,ORD0071,PROD009,Rice 5kg,Staples,Essential,2,420,365,3,0,False
+ITEM00222,ORD0072,PROD011,Toor Dal 1kg,Staples,Important,3,160,136,1,0,False
+ITEM00223,ORD0072,PROD002,Curd 400g,Dairy,Essential,1,45,37,0,0,False
+ITEM00224,ORD0073,PROD014,Cookies,Bakery,Discretionary,1,40,28,0,1,False
+ITEM00225,ORD0074,PROD010,Atta 5kg,Staples,Essential,2,280,245,0,0,False
+ITEM00226,ORD0074,PROD018,Cola 750ml,Beverages,Discretionary,2,45,32,0,0,False
+ITEM00227,ORD0074,PROD012,Sunflower Oil 1L,Staples,Important,2,150,128,3,0,False
+ITEM00228,ORD0074,PROD007,Onion 1kg,Fruits & Vegetables,Essential,1,40,30,2,0,False
+ITEM00229,ORD0075,PROD001,Milk 1L,Dairy,Essential,1,68,58,0,2,False
+ITEM00230,ORD0075,PROD014,Cookies,Bakery,Discretionary,1,40,28,0,2,True
+ITEM00231,ORD0075,PROD013,Bread,Bakery,Essential,1,50,38,3,0,False
+ITEM00232,ORD0075,PROD018,Cola 750ml,Beverages,Discretionary,2,45,32,1,0,False
+ITEM00233,ORD0075,PROD008,Tomato 1kg,Fruits & Vegetables,Essential,1,35,25,1,0,False
+ITEM00234,ORD0076,PROD001,Milk 1L,Dairy,Essential,3,68,58,0,1,False
+ITEM00235,ORD0076,PROD021,Soap (pack of 4),Personal Care,Important,2,160,120,3,0,True
+ITEM00236,ORD0077,PROD005,Banana 1 dozen,Fruits & Vegetables,Essential,1,60,42,0,0,True
+ITEM00237,ORD0077,PROD001,Milk 1L,Dairy,Essential,1,68,58,3,2,False
+ITEM00238,ORD0077,PROD007,Onion 1kg,Fruits & Vegetables,Essential,1,40,30,0,0,False
+ITEM00239,ORD0077,PROD010,Atta 5kg,Staples,Essential,1,280,245,0,0,False
+ITEM00240,ORD0078,PROD004,Imported Cheese,Dairy,Premium/non-essential,2,450,340,3,0,False
+ITEM00241,ORD0078,PROD005,Banana 1 dozen,Fruits & Vegetables,Essential,1,60,42,2,0,False
+ITEM00242,ORD0078,PROD001,Milk 1L,Dairy,Essential,1,68,58,2,0,False
+ITEM00243,ORD0079,PROD009,Rice 5kg,Staples,Essential,1,420,365,1,0,False
+ITEM00244,ORD0079,PROD011,Toor Dal 1kg,Staples,Important,3,160,136,0,0,False
+ITEM00245,ORD0079,PROD023,Toothpaste,Personal Care,Essential,1,110,85,1,0,False
+ITEM00246,ORD0080,PROD008,Tomato 1kg,Fruits & Vegetables,Essential,2,35,25,2,1,False
+ITEM00247,ORD0080,PROD018,Cola 750ml,Beverages,Discretionary,1,45,32,1,0,False
+ITEM00248,ORD0081,PROD011,Toor Dal 1kg,Staples,Important,1,160,136,3,0,False
+ITEM00249,ORD0081,PROD008,Tomato 1kg,Fruits & Vegetables,Essential,1,35,25,0,2,False
+ITEM00250,ORD0081,PROD002,Curd 400g,Dairy,Essential,2,45,37,0,0,True
+ITEM00251,ORD0081,PROD007,Onion 1kg,Fruits & Vegetables,Essential,2,40,30,0,0,False
+ITEM00252,ORD0082,PROD017,Dark Chocolate,Snacks,Premium/non-essential,2,199,140,0,0,False
+ITEM00253,ORD0082,PROD015,Chips,Snacks,Discretionary,1,30,20,0,0,False
+ITEM00254,ORD0083,PROD003,Paneer 200g,Dairy,Important,1,95,76,1,2,False
+ITEM00255,ORD0083,PROD007,Onion 1kg,Fruits & Vegetables,Essential,2,40,30,0,0,False
+ITEM00256,ORD0084,PROD022,Shampoo 340ml,Personal Care,Important,2,320,245,0,0,False
+ITEM00257,ORD0084,PROD018,Cola 750ml,Beverages,Discretionary,1,45,32,3,0,True
+ITEM00258,ORD0084,PROD013,Bread,Bakery,Essential,3,50,38,3,0,False
+ITEM00259,ORD0085,PROD017,Dark Chocolate,Snacks,Premium/non-essential,2,199,140,0,0,False
+ITEM00260,ORD0085,PROD007,Onion 1kg,Fruits & Vegetables,Essential,1,40,30,0,0,False
+ITEM00261,ORD0085,PROD001,Milk 1L,Dairy,Essential,1,68,58,0,0,False
+ITEM00262,ORD0085,PROD009,Rice 5kg,Staples,Essential,2,420,365,0,0,False
+ITEM00263,ORD0086,PROD019,Orange Juice 1L,Beverages,Important,2,130,98,2,0,False
+ITEM00264,ORD0086,PROD007,Onion 1kg,Fruits & Vegetables,Essential,1,40,30,0,0,False
+ITEM00265,ORD0087,PROD014,Cookies,Bakery,Discretionary,2,40,28,3,0,False
+ITEM00266,ORD0087,PROD010,Atta 5kg,Staples,Essential,1,280,245,0,0,False
+ITEM00267,ORD0087,PROD019,Orange Juice 1L,Beverages,Important,2,130,98,0,0,False
+ITEM00268,ORD0087,PROD021,Soap (pack of 4),Personal Care,Important,1,160,120,0,0,False
+ITEM00269,ORD0088,PROD019,Orange Juice 1L,Beverages,Important,2,130,98,0,0,False
+ITEM00270,ORD0088,PROD008,Tomato 1kg,Fruits & Vegetables,Essential,1,35,25,0,0,False
+ITEM00271,ORD0088,PROD006,Apple 1kg,Fruits & Vegetables,Important,1,180,135,0,0,False
+ITEM00272,ORD0089,PROD003,Paneer 200g,Dairy,Important,1,95,76,0,0,False
+ITEM00273,ORD0090,PROD005,Banana 1 dozen,Fruits & Vegetables,Essential,1,60,42,0,0,False
+ITEM00274,ORD0090,PROD014,Cookies,Bakery,Discretionary,3,40,28,0,0,False
+ITEM00275,ORD0091,PROD013,Bread,Bakery,Essential,2,50,38,0,1,False
+ITEM00276,ORD0091,PROD001,Milk 1L,Dairy,Essential,1,68,58,0,2,False
+ITEM00277,ORD0092,PROD013,Bread,Bakery,Essential,2,50,38,2,2,False
+ITEM00278,ORD0092,PROD014,Cookies,Bakery,Discretionary,1,40,28,0,0,False
+ITEM00279,ORD0092,PROD007,Onion 1kg,Fruits & Vegetables,Essential,1,40,30,0,1,False
+ITEM00280,ORD0093,PROD017,Dark Chocolate,Snacks,Premium/non-essential,2,199,140,0,0,False
+ITEM00281,ORD0093,PROD013,Bread,Bakery,Essential,1,50,38,1,0,False
+ITEM00282,ORD0093,PROD002,Curd 400g,Dairy,Essential,1,45,37,0,0,False
+ITEM00283,ORD0093,PROD001,Milk 1L,Dairy,Essential,1,68,58,3,0,False
+ITEM00284,ORD0093,PROD009,Rice 5kg,Staples,Essential,1,420,365,0,0,True
+ITEM00285,ORD0094,PROD018,Cola 750ml,Beverages,Discretionary,1,45,32,0,0,False
+ITEM00286,ORD0094,PROD016,Namkeen 400g,Snacks,Discretionary,2,110,80,0,0,False
+ITEM00287,ORD0095,PROD018,Cola 750ml,Beverages,Discretionary,1,45,32,3,0,False
+ITEM00288,ORD0095,PROD008,Tomato 1kg,Fruits & Vegetables,Essential,2,35,25,3,1,False
+ITEM00289,ORD0095,PROD001,Milk 1L,Dairy,Essential,3,68,58,0,1,False
+ITEM00290,ORD0095,PROD013,Bread,Bakery,Essential,2,50,38,0,0,False
+ITEM00291,ORD0096,PROD001,Milk 1L,Dairy,Essential,1,68,58,1,0,False
+ITEM00292,ORD0096,PROD008,Tomato 1kg,Fruits & Vegetables,Essential,1,35,25,2,0,False
+ITEM00293,ORD0096,PROD005,Banana 1 dozen,Fruits & Vegetables,Essential,1,60,42,0,0,False
+ITEM00294,ORD0096,PROD022,Shampoo 340ml,Personal Care,Important,2,320,245,0,0,False
+ITEM00295,ORD0096,PROD004,Imported Cheese,Dairy,Premium/non-essential,1,450,340,2,1,True
+ITEM00296,ORD0097,PROD018,Cola 750ml,Beverages,Discretionary,2,45,32,0,0,False
+ITEM00297,ORD0097,PROD006,Apple 1kg,Fruits & Vegetables,Important,1,180,135,3,0,True
+ITEM00298,ORD0097,PROD015,Chips,Snacks,Discretionary,1,30,20,3,0,False
+ITEM00299,ORD0097,PROD012,Sunflower Oil 1L,Staples,Important,1,150,128,2,0,False
+ITEM00300,ORD0098,PROD007,Onion 1kg,Fruits & Vegetables,Essential,3,40,30,3,1,False
+ITEM00301,ORD0099,PROD020,Cold Coffee,Beverages,Premium/non-essential,2,90,60,0,0,False
+ITEM00302,ORD0099,PROD003,Paneer 200g,Dairy,Important,2,95,76,2,0,False
+ITEM00303,ORD0099,PROD011,Toor Dal 1kg,Staples,Important,1,160,136,2,0,False
+ITEM00304,ORD0100,PROD020,Cold Coffee,Beverages,Premium/non-essential,2,90,60,0,0,False
+ITEM00305,ORD0100,PROD013,Bread,Bakery,Essential,2,50,38,0,2,False
+ITEM00306,ORD0100,PROD003,Paneer 200g,Dairy,Important,1,95,76,1,1,False
+ITEM00307,ORD0100,PROD005,Banana 1 dozen,Fruits & Vegetables,Essential,2,60,42,1,2,False
+ITEM00308,ORD0100,PROD007,Onion 1kg,Fruits & Vegetables,Essential,2,40,30,0,0,False
+ITEM00309,ORD0100,PROD023,Toothpaste,Personal Care,Essential,1,110,85,0,0,False
+ITEM00310,ORD0101,PROD001,Milk 1L,Dairy,Essential,1,68,58,3,0,False
+ITEM00311,ORD0101,PROD018,Cola 750ml,Beverages,Discretionary,1,45,32,1,0,False
+ITEM00312,ORD0101,PROD015,Chips,Snacks,Discretionary,3,30,20,3,0,False
+ITEM00313,ORD0101,PROD010,Atta 5kg,Staples,Essential,1,280,245,0,0,False
+ITEM00314,ORD0102,PROD005,Banana 1 dozen,Fruits & Vegetables,Essential,1,60,42,2,0,False
+ITEM00315,ORD0102,PROD003,Paneer 200g,Dairy,Important,1,95,76,0,0,False
+ITEM00316,ORD0102,PROD013,Bread,Bakery,Essential,2,50,38,0,0,False
+ITEM00317,ORD0102,PROD002,Curd 400g,Dairy,Essential,1,45,37,0,2,False
+ITEM00318,ORD0102,PROD009,Rice 5kg,Staples,Essential,2,420,365,1,0,False
+ITEM00319,ORD0102,PROD007,Onion 1kg,Fruits & Vegetables,Essential,1,40,30,0,2,False
+ITEM00320,ORD0103,PROD005,Banana 1 dozen,Fruits & Vegetables,Essential,1,60,42,1,1,False
+ITEM00321,ORD0103,PROD021,Soap (pack of 4),Personal Care,Important,3,160,120,0,0,False
+ITEM00322,ORD0104,PROD009,Rice 5kg,Staples,Essential,2,420,365,2,0,False
+ITEM00323,ORD0105,PROD003,Paneer 200g,Dairy,Important,1,95,76,3,2,False
+ITEM00324,ORD0105,PROD013,Bread,Bakery,Essential,1,50,38,0,2,False
+ITEM00325,ORD0105,PROD017,Dark Chocolate,Snacks,Premium/non-essential,1,199,140,3,0,False
+ITEM00326,ORD0106,PROD001,Milk 1L,Dairy,Essential,2,68,58,0,2,False
+ITEM00327,ORD0107,PROD008,Tomato 1kg,Fruits & Vegetables,Essential,2,35,25,2,0,False
+ITEM00328,ORD0107,PROD010,Atta 5kg,Staples,Essential,1,280,245,3,0,False
+ITEM00329,ORD0107,PROD002,Curd 400g,Dairy,Essential,3,45,37,3,2,False
+ITEM00330,ORD0107,PROD007,Onion 1kg,Fruits & Vegetables,Essential,3,40,30,2,1,False
+ITEM00331,ORD0108,PROD013,Bread,Bakery,Essential,1,50,38,3,1,False
+ITEM00332,ORD0108,PROD005,Banana 1 dozen,Fruits & Vegetables,Essential,2,60,42,2,0,False
+ITEM00333,ORD0109,PROD019,Orange Juice 1L,Beverages,Important,1,130,98,0,0,False
+ITEM00334,ORD0109,PROD006,Apple 1kg,Fruits & Vegetables,Important,1,180,135,2,0,False
+ITEM00335,ORD0109,PROD008,Tomato 1kg,Fruits & Vegetables,Essential,3,35,25,0,0,False
+ITEM00336,ORD0110,PROD018,Cola 750ml,Beverages,Discretionary,1,45,32,0,0,False
+ITEM00337,ORD0110,PROD002,Curd 400g,Dairy,Essential,1,45,37,2,1,False
+ITEM00338,ORD0110,PROD010,Atta 5kg,Staples,Essential,1,280,245,0,0,False
+ITEM00339,ORD0110,PROD005,Banana 1 dozen,Fruits & Vegetables,Essential,1,60,42,2,0,False
+ITEM00340,ORD0110,PROD001,Milk 1L,Dairy,Essential,1,68,58,1,0,False
+ITEM00341,ORD0111,PROD011,Toor Dal 1kg,Staples,Important,1,160,136,3,0,False
+ITEM00342,ORD0111,PROD018,Cola 750ml,Beverages,Discretionary,1,45,32,0,0,False
+ITEM00343,ORD0112,PROD009,Rice 5kg,Staples,Essential,1,420,365,3,0,False
+ITEM00344,ORD0112,PROD017,Dark Chocolate,Snacks,Premium/non-essential,1,199,140,0,0,False
+ITEM00345,ORD0112,PROD005,Banana 1 dozen,Fruits & Vegetables,Essential,1,60,42,0,1,False
+ITEM00346,ORD0112,PROD010,Atta 5kg,Staples,Essential,2,280,245,0,0,False
+ITEM00347,ORD0113,PROD013,Bread,Bakery,Essential,2,50,38,1,0,False
+ITEM00348,ORD0113,PROD007,Onion 1kg,Fruits & Vegetables,Essential,1,40,30,1,0,False
+ITEM00349,ORD0113,PROD006,Apple 1kg,Fruits & Vegetables,Important,1,180,135,2,0,False
+ITEM00350,ORD0113,PROD001,Milk 1L,Dairy,Essential,1,68,58,2,0,False
+ITEM00351,ORD0114,PROD002,Curd 400g,Dairy,Essential,1,45,37,3,1,False
+ITEM00352,ORD0114,PROD017,Dark Chocolate,Snacks,Premium/non-essential,2,199,140,0,0,False
+ITEM00353,ORD0114,PROD012,Sunflower Oil 1L,Staples,Important,1,150,128,0,0,False
+ITEM00354,ORD0114,PROD015,Chips,Snacks,Discretionary,1,30,20,0,0,True
+ITEM00355,ORD0114,PROD016,Namkeen 400g,Snacks,Discretionary,1,110,80,2,0,False
+ITEM00356,ORD0115,PROD020,Cold Coffee,Beverages,Premium/non-essential,2,90,60,1,0,False
+ITEM00357,ORD0116,PROD019,Orange Juice 1L,Beverages,Important,1,130,98,0,0,False
+ITEM00358,ORD0116,PROD001,Milk 1L,Dairy,Essential,2,68,58,2,1,False
+ITEM00359,ORD0116,PROD012,Sunflower Oil 1L,Staples,Important,1,150,128,3,0,False
+ITEM00360,ORD0116,PROD010,Atta 5kg,Staples,Essential,2,280,245,1,0,False
+ITEM00361,ORD0117,PROD003,Paneer 200g,Dairy,Important,3,95,76,2,0,False
+ITEM00362,ORD0117,PROD010,Atta 5kg,Staples,Essential,1,280,245,0,0,False
+ITEM00363,ORD0117,PROD008,Tomato 1kg,Fruits & Vegetables,Essential,2,35,25,3,0,False
+ITEM00364,ORD0118,PROD001,Milk 1L,Dairy,Essential,1,68,58,3,0,False
+ITEM00365,ORD0118,PROD005,Banana 1 dozen,Fruits & Vegetables,Essential,1,60,42,3,1,False
+ITEM00366,ORD0118,PROD007,Onion 1kg,Fruits & Vegetables,Essential,3,40,30,0,0,False
+ITEM00367,ORD0119,PROD013,Bread,Bakery,Essential,1,50,38,0,0,False
+ITEM00368,ORD0119,PROD023,Toothpaste,Personal Care,Essential,1,110,85,2,0,False
+ITEM00369,ORD0120,PROD005,Banana 1 dozen,Fruits & Vegetables,Essential,1,60,42,0,0,False
+ITEM00370,ORD0120,PROD007,Onion 1kg,Fruits & Vegetables,Essential,2,40,30,0,1,False
+ITEM00371,ORD0120,PROD001,Milk 1L,Dairy,Essential,1,68,58,3,0,False
+ITEM00372,ORD0121,PROD013,Bread,Bakery,Essential,2,50,38,0,0,False
+ITEM00373,ORD0121,PROD005,Banana 1 dozen,Fruits & Vegetables,Essential,2,60,42,0,0,False
+ITEM00374,ORD0121,PROD006,Apple 1kg,Fruits & Vegetables,Important,1,180,135,0,0,False
+ITEM00375,ORD0121,PROD021,Soap (pack of 4),Personal Care,Important,1,160,120,0,0,False
+ITEM00376,ORD0121,PROD009,Rice 5kg,Staples,Essential,2,420,365,0,0,False
+ITEM00377,ORD0121,PROD001,Milk 1L,Dairy,Essential,1,68,58,3,0,False
+ITEM00378,ORD0122,PROD007,Onion 1kg,Fruits & Vegetables,Essential,1,40,30,0,1,False
+ITEM00379,ORD0122,PROD006,Apple 1kg,Fruits & Vegetables,Important,1,180,135,2,0,False
+ITEM00380,ORD0122,PROD019,Orange Juice 1L,Beverages,Important,2,130,98,1,0,False
+ITEM00381,ORD0122,PROD018,Cola 750ml,Beverages,Discretionary,1,45,32,0,0,False
+ITEM00382,ORD0122,PROD011,Toor Dal 1kg,Staples,Important,2,160,136,0,0,False
+ITEM00383,ORD0123,PROD005,Banana 1 dozen,Fruits & Vegetables,Essential,1,60,42,0,0,False
+ITEM00384,ORD0123,PROD021,Soap (pack of 4),Personal Care,Important,1,160,120,0,0,False
+ITEM00385,ORD0124,PROD002,Curd 400g,Dairy,Essential,1,45,37,3,0,False
+ITEM00386,ORD0124,PROD009,Rice 5kg,Staples,Essential,1,420,365,2,0,False
+ITEM00387,ORD0124,PROD024,Face Wash,Personal Care,Premium/non-essential,1,250,170,0,0,False
+ITEM00388,ORD0124,PROD018,Cola 750ml,Beverages,Discretionary,1,45,32,0,0,False
+ITEM00389,ORD0125,PROD003,Paneer 200g,Dairy,Important,1,95,76,0,0,False
+ITEM00390,ORD0125,PROD011,Toor Dal 1kg,Staples,Important,1,160,136,0,0,False
+ITEM00391,ORD0125,PROD013,Bread,Bakery,Essential,3,50,38,1,2,False
+ITEM00392,ORD0125,PROD002,Curd 400g,Dairy,Essential,1,45,37,0,0,False
+ITEM00393,ORD0125,PROD015,Chips,Snacks,Discretionary,1,30,20,0,0,False
+ITEM00394,ORD0125,PROD007,Onion 1kg,Fruits & Vegetables,Essential,2,40,30,2,2,False
+ITEM00395,ORD0125,PROD008,Tomato 1kg,Fruits & Vegetables,Essential,2,35,25,0,2,False
+ITEM00396,ORD0125,PROD018,Cola 750ml,Beverages,Discretionary,3,45,32,1,0,False
+ITEM00397,ORD0126,PROD024,Face Wash,Personal Care,Premium/non-essential,1,250,170,1,0,False
+ITEM00398,ORD0126,PROD001,Milk 1L,Dairy,Essential,1,68,58,0,0,False
+ITEM00399,ORD0126,PROD013,Bread,Bakery,Essential,1,50,38,0,0,True
+ITEM00400,ORD0127,PROD008,Tomato 1kg,Fruits & Vegetables,Essential,1,35,25,3,2,False
+ITEM00401,ORD0127,PROD015,Chips,Snacks,Discretionary,3,30,20,1,0,False
+ITEM00402,ORD0127,PROD018,Cola 750ml,Beverages,Discretionary,2,45,32,1,0,False
+ITEM00403,ORD0128,PROD015,Chips,Snacks,Discretionary,2,30,20,1,0,False
+ITEM00404,ORD0128,PROD012,Sunflower Oil 1L,Staples,Important,1,150,128,3,0,False
+ITEM00405,ORD0128,PROD010,Atta 5kg,Staples,Essential,2,280,245,0,0,False
+ITEM00406,ORD0128,PROD003,Paneer 200g,Dairy,Important,1,95,76,0,1,False
+ITEM00407,ORD0129,PROD014,Cookies,Bakery,Discretionary,1,40,28,2,0,False
+ITEM00408,ORD0129,PROD008,Tomato 1kg,Fruits & Vegetables,Essential,1,35,25,0,0,False
+ITEM00409,ORD0129,PROD006,Apple 1kg,Fruits & Vegetables,Important,2,180,135,0,0,False
+ITEM00410,ORD0130,PROD003,Paneer 200g,Dairy,Important,2,95,76,0,0,False
+ITEM00411,ORD0130,PROD018,Cola 750ml,Beverages,Discretionary,1,45,32,3,0,False
+ITEM00412,ORD0130,PROD016,Namkeen 400g,Snacks,Discretionary,1,110,80,3,0,False
+ITEM00413,ORD0130,PROD017,Dark Chocolate,Snacks,Premium/non-essential,1,199,140,0,0,False
+ITEM00414,ORD0130,PROD002,Curd 400g,Dairy,Essential,2,45,37,0,0,False
+ITEM00415,ORD0131,PROD005,Banana 1 dozen,Fruits & Vegetables,Essential,2,60,42,0,0,False
+ITEM00416,ORD0131,PROD001,Milk 1L,Dairy,Essential,2,68,58,3,1,False
+ITEM00417,ORD0132,PROD010,Atta 5kg,Staples,Essential,1,280,245,1,0,False
+ITEM00418,ORD0132,PROD013,Bread,Bakery,Essential,1,50,38,1,0,False
+ITEM00419,ORD0133,PROD017,Dark Chocolate,Snacks,Premium/non-essential,1,199,140,0,0,False
+ITEM00420,ORD0133,PROD019,Orange Juice 1L,Beverages,Important,1,130,98,0,0,False
+ITEM00421,ORD0134,PROD002,Curd 400g,Dairy,Essential,1,45,37,3,0,False
+ITEM00422,ORD0134,PROD005,Banana 1 dozen,Fruits & Vegetables,Essential,3,60,42,0,0,False
+ITEM00423,ORD0134,PROD007,Onion 1kg,Fruits & Vegetables,Essential,1,40,30,0,0,False
+ITEM00424,ORD0134,PROD006,Apple 1kg,Fruits & Vegetables,Important,2,180,135,3,0,False
+ITEM00425,ORD0135,PROD007,Onion 1kg,Fruits & Vegetables,Essential,2,40,30,3,0,False
+ITEM00426,ORD0135,PROD015,Chips,Snacks,Discretionary,1,30,20,0,0,False
+ITEM00427,ORD0135,PROD018,Cola 750ml,Beverages,Discretionary,2,45,32,0,0,False
+ITEM00428,ORD0136,PROD013,Bread,Bakery,Essential,1,50,38,0,1,False
+ITEM00429,ORD0136,PROD014,Cookies,Bakery,Discretionary,1,40,28,0,1,False
+ITEM00430,ORD0136,PROD008,Tomato 1kg,Fruits & Vegetables,Essential,1,35,25,0,0,False
+ITEM00431,ORD0137,PROD005,Banana 1 dozen,Fruits & Vegetables,Essential,3,60,42,2,0,False
+ITEM00432,ORD0137,PROD022,Shampoo 340ml,Personal Care,Important,3,320,245,0,0,True
+ITEM00433,ORD0137,PROD008,Tomato 1kg,Fruits & Vegetables,Essential,3,35,25,0,0,True
+ITEM00434,ORD0137,PROD007,Onion 1kg,Fruits & Vegetables,Essential,2,40,30,3,0,False
+ITEM00435,ORD0137,PROD014,Cookies,Bakery,Discretionary,1,40,28,2,1,False
+ITEM00436,ORD0138,PROD008,Tomato 1kg,Fruits & Vegetables,Essential,2,35,25,0,1,False
+ITEM00437,ORD0138,PROD019,Orange Juice 1L,Beverages,Important,1,130,98,2,0,False
+ITEM00438,ORD0138,PROD014,Cookies,Bakery,Discretionary,2,40,28,0,0,False
+ITEM00439,ORD0139,PROD002,Curd 400g,Dairy,Essential,1,45,37,3,0,False
+ITEM00440,ORD0139,PROD009,Rice 5kg,Staples,Essential,2,420,365,2,0,False
+ITEM00441,ORD0139,PROD004,Imported Cheese,Dairy,Premium/non-essential,1,450,340,0,0,False
+ITEM00442,ORD0140,PROD003,Paneer 200g,Dairy,Important,1,95,76,1,0,False
+ITEM00443,ORD0140,PROD013,Bread,Bakery,Essential,1,50,38,0,2,False
+ITEM00444,ORD0140,PROD015,Chips,Snacks,Discretionary,1,30,20,0,0,False
+ITEM00445,ORD0140,PROD005,Banana 1 dozen,Fruits & Vegetables,Essential,1,60,42,0,0,False
+ITEM00446,ORD0141,PROD001,Milk 1L,Dairy,Essential,1,68,58,0,2,False
+ITEM00447,ORD0141,PROD021,Soap (pack of 4),Personal Care,Important,1,160,120,2,0,False
+ITEM00448,ORD0141,PROD020,Cold Coffee,Beverages,Premium/non-essential,1,90,60,2,0,False
+ITEM00449,ORD0141,PROD018,Cola 750ml,Beverages,Discretionary,1,45,32,3,0,False
+ITEM00450,ORD0141,PROD016,Namkeen 400g,Snacks,Discretionary,1,110,80,3,0,False
+ITEM00451,ORD0141,PROD013,Bread,Bakery,Essential,1,50,38,0,0,False
+ITEM00452,ORD0141,PROD008,Tomato 1kg,Fruits & Vegetables,Essential,2,35,25,0,0,False
+ITEM00453,ORD0142,PROD019,Orange Juice 1L,Beverages,Important,1,130,98,3,0,True
+ITEM00454,ORD0142,PROD008,Tomato 1kg,Fruits & Vegetables,Essential,1,35,25,2,0,False
+ITEM00455,ORD0142,PROD012,Sunflower Oil 1L,Staples,Important,1,150,128,0,0,True
+ITEM00456,ORD0142,PROD001,Milk 1L,Dairy,Essential,2,68,58,0,2,False
+ITEM00457,ORD0142,PROD003,Paneer 200g,Dairy,Important,3,95,76,2,0,False
+ITEM00458,ORD0142,PROD022,Shampoo 340ml,Personal Care,Important,1,320,245,1,0,False
+ITEM00459,ORD0143,PROD004,Imported Cheese,Dairy,Premium/non-essential,3,450,340,2,0,False
+ITEM00460,ORD0143,PROD005,Banana 1 dozen,Fruits & Vegetables,Essential,1,60,42,3,0,False
+ITEM00461,ORD0143,PROD002,Curd 400g,Dairy,Essential,2,45,37,0,0,False
+ITEM00462,ORD0144,PROD018,Cola 750ml,Beverages,Discretionary,2,45,32,3,0,False
+ITEM00463,ORD0144,PROD007,Onion 1kg,Fruits & Vegetables,Essential,2,40,30,0,0,False
+ITEM00464,ORD0144,PROD008,Tomato 1kg,Fruits & Vegetables,Essential,2,35,25,2,1,False
+ITEM00465,ORD0144,PROD020,Cold Coffee,Beverages,Premium/non-essential,1,90,60,0,0,False
+ITEM00466,ORD0145,PROD003,Paneer 200g,Dairy,Important,1,95,76,0,0,False
+ITEM00467,ORD0146,PROD012,Sunflower Oil 1L,Staples,Important,3,150,128,2,0,False
+ITEM00468,ORD0146,PROD017,Dark Chocolate,Snacks,Premium/non-essential,1,199,140,3,0,False
+ITEM00469,ORD0146,PROD014,Cookies,Bakery,Discretionary,1,40,28,1,0,False
+ITEM00470,ORD0146,PROD007,Onion 1kg,Fruits & Vegetables,Essential,1,40,30,0,1,False
+ITEM00471,ORD0147,PROD012,Sunflower Oil 1L,Staples,Important,1,150,128,3,0,False
+ITEM00472,ORD0147,PROD001,Milk 1L,Dairy,Essential,2,68,58,0,0,False
+ITEM00473,ORD0147,PROD009,Rice 5kg,Staples,Essential,3,420,365,3,0,False
+ITEM00474,ORD0148,PROD013,Bread,Bakery,Essential,1,50,38,0,0,False
+ITEM00475,ORD0148,PROD001,Milk 1L,Dairy,Essential,1,68,58,0,0,False
+ITEM00476,ORD0148,PROD014,Cookies,Bakery,Discretionary,2,40,28,0,0,False
+ITEM00477,ORD0148,PROD023,Toothpaste,Personal Care,Essential,1,110,85,3,0,False
+ITEM00478,ORD0149,PROD009,Rice 5kg,Staples,Essential,1,420,365,0,0,False
+ITEM00479,ORD0149,PROD016,Namkeen 400g,Snacks,Discretionary,1,110,80,1,0,False
+ITEM00480,ORD0149,PROD012,Sunflower Oil 1L,Staples,Important,1,150,128,0,0,False
+ITEM00481,ORD0150,PROD002,Curd 400g,Dairy,Essential,3,45,37,3,1,False
+ITEM00482,ORD0150,PROD005,Banana 1 dozen,Fruits & Vegetables,Essential,1,60,42,0,0,False
+ITEM00483,ORD0150,PROD013,Bread,Bakery,Essential,1,50,38,0,0,False
+ITEM00484,ORD0150,PROD014,Cookies,Bakery,Discretionary,1,40,28,1,0,False
+ITEM00485,ORD0150,PROD011,Toor Dal 1kg,Staples,Important,2,160,136,0,0,False
+ITEM00486,ORD0150,PROD010,Atta 5kg,Staples,Essential,1,280,245,3,0,False
+ITEM00487,ORD0151,PROD013,Bread,Bakery,Essential,1,50,38,3,2,False
+ITEM00488,ORD0151,PROD020,Cold Coffee,Beverages,Premium/non-essential,2,90,60,2,0,False
+ITEM00489,ORD0151,PROD012,Sunflower Oil 1L,Staples,Important,1,150,128,0,0,True
+ITEM00490,ORD0152,PROD001,Milk 1L,Dairy,Essential,1,68,58,0,0,False
+ITEM00491,ORD0152,PROD005,Banana 1 dozen,Fruits & Vegetables,Essential,1,60,42,0,0,False
+ITEM00492,ORD0152,PROD010,Atta 5kg,Staples,Essential,2,280,245,3,0,False
+ITEM00493,ORD0152,PROD015,Chips,Snacks,Discretionary,1,30,20,0,0,False
+ITEM00494,ORD0153,PROD010,Atta 5kg,Staples,Essential,3,280,245,0,0,False
+ITEM00495,ORD0153,PROD001,Milk 1L,Dairy,Essential,1,68,58,0,0,False
+ITEM00496,ORD0153,PROD011,Toor Dal 1kg,Staples,Important,1,160,136,0,0,False
+ITEM00497,ORD0153,PROD006,Apple 1kg,Fruits & Vegetables,Important,1,180,135,2,0,False
+ITEM00498,ORD0154,PROD008,Tomato 1kg,Fruits & Vegetables,Essential,2,35,25,2,0,False
+ITEM00499,ORD0154,PROD001,Milk 1L,Dairy,Essential,1,68,58,0,1,False
+ITEM00500,ORD0154,PROD009,Rice 5kg,Staples,Essential,1,420,365,3,0,True
+ITEM00501,ORD0154,PROD003,Paneer 200g,Dairy,Important,1,95,76,2,0,True
+ITEM00502,ORD0154,PROD020,Cold Coffee,Beverages,Premium/non-essential,3,90,60,3,0,False
+ITEM00503,ORD0155,PROD005,Banana 1 dozen,Fruits & Vegetables,Essential,1,60,42,0,0,False
+ITEM00504,ORD0155,PROD006,Apple 1kg,Fruits & Vegetables,Important,1,180,135,0,1,False
+ITEM00505,ORD0156,PROD013,Bread,Bakery,Essential,1,50,38,2,1,False
+ITEM00506,ORD0156,PROD001,Milk 1L,Dairy,Essential,2,68,58,1,1,False
+ITEM00507,ORD0156,PROD008,Tomato 1kg,Fruits & Vegetables,Essential,1,35,25,0,2,False
+ITEM00508,ORD0157,PROD008,Tomato 1kg,Fruits & Vegetables,Essential,1,35,25,0,0,False
+ITEM00509,ORD0157,PROD005,Banana 1 dozen,Fruits & Vegetables,Essential,3,60,42,0,0,False
+ITEM00510,ORD0157,PROD004,Imported Cheese,Dairy,Premium/non-essential,1,450,340,1,0,False
+ITEM00511,ORD0157,PROD018,Cola 750ml,Beverages,Discretionary,1,45,32,0,0,False
+ITEM00512,ORD0158,PROD010,Atta 5kg,Staples,Essential,1,280,245,1,0,False
+ITEM00513,ORD0158,PROD023,Toothpaste,Personal Care,Essential,1,110,85,3,0,False
+ITEM00514,ORD0158,PROD007,Onion 1kg,Fruits & Vegetables,Essential,2,40,30,0,2,False
+ITEM00515,ORD0158,PROD006,Apple 1kg,Fruits & Vegetables,Important,1,180,135,1,0,False
+ITEM00516,ORD0158,PROD016,Namkeen 400g,Snacks,Discretionary,1,110,80,2,0,False
+ITEM00517,ORD0159,PROD002,Curd 400g,Dairy,Essential,2,45,37,3,0,False
+ITEM00518,ORD0159,PROD011,Toor Dal 1kg,Staples,Important,1,160,136,2,0,False
+ITEM00519,ORD0159,PROD015,Chips,Snacks,Discretionary,1,30,20,3,0,False
+ITEM00520,ORD0159,PROD016,Namkeen 400g,Snacks,Discretionary,1,110,80,3,0,False
+ITEM00521,ORD0160,PROD023,Toothpaste,Personal Care,Essential,1,110,85,1,0,False
+ITEM00522,ORD0160,PROD001,Milk 1L,Dairy,Essential,1,68,58,0,2,False
+ITEM00523,ORD0160,PROD005,Banana 1 dozen,Fruits & Vegetables,Essential,1,60,42,2,0,False
+ITEM00524,ORD0161,PROD018,Cola 750ml,Beverages,Discretionary,1,45,32,0,0,False
+ITEM00525,ORD0161,PROD013,Bread,Bakery,Essential,1,50,38,1,2,False
+ITEM00526,ORD0161,PROD023,Toothpaste,Personal Care,Essential,1,110,85,0,0,False
+ITEM00527,ORD0162,PROD011,Toor Dal 1kg,Staples,Important,2,160,136,0,0,False
+ITEM00528,ORD0162,PROD014,Cookies,Bakery,Discretionary,1,40,28,2,0,False
+ITEM00529,ORD0162,PROD001,Milk 1L,Dairy,Essential,1,68,58,3,2,False
+ITEM00530,ORD0162,PROD008,Tomato 1kg,Fruits & Vegetables,Essential,1,35,25,2,0,False
+ITEM00531,ORD0162,PROD013,Bread,Bakery,Essential,3,50,38,2,0,False
+ITEM00532,ORD0162,PROD002,Curd 400g,Dairy,Essential,1,45,37,1,1,False
+ITEM00533,ORD0163,PROD013,Bread,Bakery,Essential,1,50,38,1,0,False
+ITEM00534,ORD0163,PROD005,Banana 1 dozen,Fruits & Vegetables,Essential,1,60,42,0,0,False
+ITEM00535,ORD0163,PROD015,Chips,Snacks,Discretionary,1,30,20,0,0,True
+ITEM00536,ORD0164,PROD002,Curd 400g,Dairy,Essential,3,45,37,0,0,False
+ITEM00537,ORD0165,PROD008,Tomato 1kg,Fruits & Vegetables,Essential,1,35,25,3,2,False
+ITEM00538,ORD0165,PROD021,Soap (pack of 4),Personal Care,Important,1,160,120,2,0,False
+ITEM00539,ORD0165,PROD020,Cold Coffee,Beverages,Premium/non-essential,1,90,60,1,0,False
+ITEM00540,ORD0166,PROD011,Toor Dal 1kg,Staples,Important,2,160,136,0,0,False
+ITEM00541,ORD0166,PROD008,Tomato 1kg,Fruits & Vegetables,Essential,1,35,25,0,1,False
+ITEM00542,ORD0167,PROD003,Paneer 200g,Dairy,Important,1,95,76,2,2,False
+ITEM00543,ORD0167,PROD001,Milk 1L,Dairy,Essential,1,68,58,2,2,False
+ITEM00544,ORD0168,PROD020,Cold Coffee,Beverages,Premium/non-essential,3,90,60,0,0,False
+ITEM00545,ORD0168,PROD005,Banana 1 dozen,Fruits & Vegetables,Essential,2,60,42,0,0,False
+ITEM00546,ORD0168,PROD008,Tomato 1kg,Fruits & Vegetables,Essential,1,35,25,0,0,False
+ITEM00547,ORD0169,PROD019,Orange Juice 1L,Beverages,Important,1,130,98,2,0,False
+ITEM00548,ORD0169,PROD014,Cookies,Bakery,Discretionary,2,40,28,0,0,False
+ITEM00549,ORD0169,PROD001,Milk 1L,Dairy,Essential,1,68,58,0,2,False
+ITEM00550,ORD0170,PROD015,Chips,Snacks,Discretionary,1,30,20,0,0,False
+ITEM00551,ORD0170,PROD002,Curd 400g,Dairy,Essential,1,45,37,3,0,False
+ITEM00552,ORD0170,PROD010,Atta 5kg,Staples,Essential,2,280,245,0,0,False
+ITEM00553,ORD0170,PROD023,Toothpaste,Personal Care,Essential,1,110,85,0,0,False
+ITEM00554,ORD0171,PROD001,Milk 1L,Dairy,Essential,1,68,58,1,0,False
+ITEM00555,ORD0171,PROD024,Face Wash,Personal Care,Premium/non-essential,1,250,170,1,0,False
+ITEM00556,ORD0172,PROD015,Chips,Snacks,Discretionary,2,30,20,1,0,False
+ITEM00557,ORD0172,PROD005,Banana 1 dozen,Fruits & Vegetables,Essential,1,60,42,2,0,False
+ITEM00558,ORD0172,PROD001,Milk 1L,Dairy,Essential,1,68,58,0,0,False
+ITEM00559,ORD0173,PROD008,Tomato 1kg,Fruits & Vegetables,Essential,1,35,25,3,1,False
+ITEM00560,ORD0173,PROD016,Namkeen 400g,Snacks,Discretionary,1,110,80,0,0,False
+ITEM00561,ORD0173,PROD023,Toothpaste,Personal Care,Essential,1,110,85,0,0,False
+ITEM00562,ORD0173,PROD013,Bread,Bakery,Essential,1,50,38,1,0,False
+ITEM00563,ORD0174,PROD013,Bread,Bakery,Essential,2,50,38,1,2,False
+ITEM00564,ORD0175,PROD021,Soap (pack of 4),Personal Care,Important,1,160,120,0,0,False
+ITEM00565,ORD0175,PROD013,Bread,Bakery,Essential,1,50,38,2,0,False
+ITEM00566,ORD0175,PROD015,Chips,Snacks,Discretionary,2,30,20,2,0,False
+ITEM00567,ORD0176,PROD006,Apple 1kg,Fruits & Vegetables,Important,1,180,135,3,0,False
+ITEM00568,ORD0176,PROD016,Namkeen 400g,Snacks,Discretionary,1,110,80,0,0,False
+ITEM00569,ORD0176,PROD015,Chips,Snacks,Discretionary,1,30,20,0,0,False
+ITEM00570,ORD0177,PROD004,Imported Cheese,Dairy,Premium/non-essential,1,450,340,1,0,False
+ITEM00571,ORD0177,PROD008,Tomato 1kg,Fruits & Vegetables,Essential,1,35,25,0,0,False
+ITEM00572,ORD0178,PROD002,Curd 400g,Dairy,Essential,3,45,37,0,1,False
+ITEM00573,ORD0178,PROD015,Chips,Snacks,Discretionary,2,30,20,0,0,False
+ITEM00574,ORD0179,PROD021,Soap (pack of 4),Personal Care,Important,2,160,120,2,0,True
+ITEM00575,ORD0179,PROD019,Orange Juice 1L,Beverages,Important,1,130,98,1,0,False
+ITEM00576,ORD0179,PROD007,Onion 1kg,Fruits & Vegetables,Essential,2,40,30,0,0,False
+ITEM00577,ORD0179,PROD001,Milk 1L,Dairy,Essential,1,68,58,0,2,False
+ITEM00578,ORD0179,PROD023,Toothpaste,Personal Care,Essential,3,110,85,0,0,False
+ITEM00579,ORD0180,PROD015,Chips,Snacks,Discretionary,1,30,20,3,0,False
+ITEM00580,ORD0180,PROD007,Onion 1kg,Fruits & Vegetables,Essential,2,40,30,0,1,True
+ITEM00581,ORD0180,PROD008,Tomato 1kg,Fruits & Vegetables,Essential,1,35,25,0,2,False
+ITEM00582,ORD0181,PROD007,Onion 1kg,Fruits & Vegetables,Essential,1,40,30,0,0,False
+ITEM00583,ORD0182,PROD004,Imported Cheese,Dairy,Premium/non-essential,1,450,340,0,0,False
+ITEM00584,ORD0182,PROD007,Onion 1kg,Fruits & Vegetables,Essential,1,40,30,2,0,False
+ITEM00585,ORD0182,PROD005,Banana 1 dozen,Fruits & Vegetables,Essential,1,60,42,2,0,False
+ITEM00586,ORD0182,PROD013,Bread,Bakery,Essential,1,50,38,3,2,False
+ITEM00587,ORD0183,PROD003,Paneer 200g,Dairy,Important,1,95,76,1,2,False
+ITEM00588,ORD0183,PROD021,Soap (pack of 4),Personal Care,Important,1,160,120,0,0,False
+ITEM00589,ORD0184,PROD008,Tomato 1kg,Fruits & Vegetables,Essential,1,35,25,0,0,False
+ITEM00590,ORD0184,PROD006,Apple 1kg,Fruits & Vegetables,Important,1,180,135,0,1,False
+ITEM00591,ORD0184,PROD002,Curd 400g,Dairy,Essential,2,45,37,0,0,False
+ITEM00592,ORD0184,PROD015,Chips,Snacks,Discretionary,2,30,20,3,0,False
+ITEM00593,ORD0184,PROD005,Banana 1 dozen,Fruits & Vegetables,Essential,2,60,42,0,0,False
+ITEM00594,ORD0185,PROD002,Curd 400g,Dairy,Essential,2,45,37,1,0,False
+ITEM00595,ORD0185,PROD001,Milk 1L,Dairy,Essential,3,68,58,2,1,False
+ITEM00596,ORD0185,PROD020,Cold Coffee,Beverages,Premium/non-essential,2,90,60,1,0,False
+ITEM00597,ORD0186,PROD008,Tomato 1kg,Fruits & Vegetables,Essential,3,35,25,0,0,True
+ITEM00598,ORD0186,PROD001,Milk 1L,Dairy,Essential,1,68,58,1,2,False
+ITEM00599,ORD0186,PROD013,Bread,Bakery,Essential,1,50,38,2,0,False
+ITEM00600,ORD0186,PROD011,Toor Dal 1kg,Staples,Important,1,160,136,2,0,False
+ITEM00601,ORD0186,PROD004,Imported Cheese,Dairy,Premium/non-essential,1,450,340,3,0,False
+ITEM00602,ORD0187,PROD008,Tomato 1kg,Fruits & Vegetables,Essential,2,35,25,3,0,False
+ITEM00603,ORD0187,PROD002,Curd 400g,Dairy,Essential,1,45,37,0,0,False
+ITEM00604,ORD0187,PROD014,Cookies,Bakery,Discretionary,1,40,28,2,0,False
+ITEM00605,ORD0188,PROD016,Namkeen 400g,Snacks,Discretionary,1,110,80,0,0,False
+ITEM00606,ORD0188,PROD006,Apple 1kg,Fruits & Vegetables,Important,1,180,135,3,2,False
+ITEM00607,ORD0188,PROD011,Toor Dal 1kg,Staples,Important,2,160,136,0,0,False
+ITEM00608,ORD0188,PROD009,Rice 5kg,Staples,Essential,1,420,365,3,0,False
+ITEM00609,ORD0188,PROD015,Chips,Snacks,Discretionary,1,30,20,0,0,False
+ITEM00610,ORD0189,PROD002,Curd 400g,Dairy,Essential,1,45,37,0,0,False
+ITEM00611,ORD0189,PROD001,Milk 1L,Dairy,Essential,1,68,58,0,1,False
+ITEM00612,ORD0189,PROD006,Apple 1kg,Fruits & Vegetables,Important,1,180,135,0,1,False
+ITEM00613,ORD0189,PROD018,Cola 750ml,Beverages,Discretionary,1,45,32,0,0,False
+ITEM00614,ORD0189,PROD005,Banana 1 dozen,Fruits & Vegetables,Essential,2,60,42,0,0,False
+ITEM00615,ORD0190,PROD015,Chips,Snacks,Discretionary,1,30,20,0,0,False
+ITEM00616,ORD0190,PROD010,Atta 5kg,Staples,Essential,1,280,245,0,0,False
+ITEM00617,ORD0190,PROD013,Bread,Bakery,Essential,1,50,38,0,0,False
+ITEM00618,ORD0190,PROD021,Soap (pack of 4),Personal Care,Important,2,160,120,2,0,False
+ITEM00619,ORD0190,PROD018,Cola 750ml,Beverages,Discretionary,3,45,32,0,0,False
+ITEM00620,ORD0190,PROD014,Cookies,Bakery,Discretionary,1,40,28,0,0,False
+ITEM00621,ORD0190,PROD016,Namkeen 400g,Snacks,Discretionary,2,110,80,3,0,False
+ITEM00622,ORD0191,PROD012,Sunflower Oil 1L,Staples,Important,1,150,128,0,0,False
+ITEM00623,ORD0191,PROD008,Tomato 1kg,Fruits & Vegetables,Essential,2,35,25,2,0,False
+ITEM00624,ORD0191,PROD019,Orange Juice 1L,Beverages,Important,1,130,98,3,0,False
+ITEM00625,ORD0191,PROD001,Milk 1L,Dairy,Essential,1,68,58,3,0,False
+ITEM00626,ORD0192,PROD015,Chips,Snacks,Discretionary,2,30,20,0,0,False
+ITEM00627,ORD0192,PROD001,Milk 1L,Dairy,Essential,2,68,58,1,0,False
+ITEM00628,ORD0193,PROD002,Curd 400g,Dairy,Essential,2,45,37,3,0,False
+ITEM00629,ORD0194,PROD020,Cold Coffee,Beverages,Premium/non-essential,2,90,60,1,0,False
+ITEM00630,ORD0194,PROD007,Onion 1kg,Fruits & Vegetables,Essential,2,40,30,0,0,False
+ITEM00631,ORD0194,PROD001,Milk 1L,Dairy,Essential,1,68,58,2,0,False
+ITEM00632,ORD0194,PROD013,Bread,Bakery,Essential,2,50,38,0,0,False
+ITEM00633,ORD0195,PROD016,Namkeen 400g,Snacks,Discretionary,3,110,80,1,0,False
+ITEM00634,ORD0195,PROD021,Soap (pack of 4),Personal Care,Important,1,160,120,1,0,False
+ITEM00635,ORD0195,PROD007,Onion 1kg,Fruits & Vegetables,Essential,1,40,30,1,0,False
+ITEM00636,ORD0195,PROD013,Bread,Bakery,Essential,1,50,38,0,2,False
+ITEM00637,ORD0196,PROD008,Tomato 1kg,Fruits & Vegetables,Essential,1,35,25,0,0,False
+ITEM00638,ORD0196,PROD005,Banana 1 dozen,Fruits & Vegetables,Essential,1,60,42,1,0,False
+ITEM00639,ORD0196,PROD007,Onion 1kg,Fruits & Vegetables,Essential,1,40,30,0,0,False
+ITEM00640,ORD0196,PROD018,Cola 750ml,Beverages,Discretionary,2,45,32,0,0,False
+ITEM00641,ORD0197,PROD002,Curd 400g,Dairy,Essential,1,45,37,1,1,False
+ITEM00642,ORD0197,PROD001,Milk 1L,Dairy,Essential,2,68,58,0,0,False
+ITEM00643,ORD0197,PROD005,Banana 1 dozen,Fruits & Vegetables,Essential,1,60,42,0,0,False
+ITEM00644,ORD0198,PROD001,Milk 1L,Dairy,Essential,3,68,58,0,0,False
+ITEM00645,ORD0198,PROD006,Apple 1kg,Fruits & Vegetables,Important,1,180,135,0,0,False
+ITEM00646,ORD0198,PROD008,Tomato 1kg,Fruits & Vegetables,Essential,1,35,25,0,0,False
+ITEM00647,ORD0198,PROD018,Cola 750ml,Beverages,Discretionary,2,45,32,0,0,False
+ITEM00648,ORD0198,PROD011,Toor Dal 1kg,Staples,Important,2,160,136,3,0,False
+ITEM00649,ORD0199,PROD016,Namkeen 400g,Snacks,Discretionary,2,110,80,2,0,False
+ITEM00650,ORD0199,PROD013,Bread,Bakery,Essential,1,50,38,0,1,False
+ITEM00651,ORD0199,PROD021,Soap (pack of 4),Personal Care,Important,1,160,120,0,0,False
+ITEM00652,ORD0200,PROD014,Cookies,Bakery,Discretionary,2,40,28,2,0,False
+ITEM00653,ORD0201,PROD002,Curd 400g,Dairy,Essential,1,45,37,1,0,False
+ITEM00654,ORD0201,PROD013,Bread,Bakery,Essential,2,50,38,0,2,False
+ITEM00655,ORD0202,PROD019,Orange Juice 1L,Beverages,Important,1,130,98,0,0,False
+ITEM00656,ORD0202,PROD003,Paneer 200g,Dairy,Important,1,95,76,0,2,False
+ITEM00657,ORD0202,PROD005,Banana 1 dozen,Fruits & Vegetables,Essential,1,60,42,0,0,False
+ITEM00658,ORD0203,PROD013,Bread,Bakery,Essential,1,50,38,1,0,False
+ITEM00659,ORD0203,PROD011,Toor Dal 1kg,Staples,Important,1,160,136,0,0,False
+ITEM00660,ORD0203,PROD015,Chips,Snacks,Discretionary,1,30,20,1,0,False
+ITEM00661,ORD0204,PROD005,Banana 1 dozen,Fruits & Vegetables,Essential,1,60,42,1,2,False
+ITEM00662,ORD0204,PROD015,Chips,Snacks,Discretionary,1,30,20,3,0,False
+ITEM00663,ORD0205,PROD019,Orange Juice 1L,Beverages,Important,1,130,98,0,0,False
+ITEM00664,ORD0205,PROD013,Bread,Bakery,Essential,1,50,38,0,0,False
+ITEM00665,ORD0205,PROD010,Atta 5kg,Staples,Essential,2,280,245,0,0,False
+ITEM00666,ORD0205,PROD005,Banana 1 dozen,Fruits & Vegetables,Essential,2,60,42,0,0,False
+ITEM00667,ORD0206,PROD009,Rice 5kg,Staples,Essential,2,420,365,1,0,False
+ITEM00668,ORD0206,PROD007,Onion 1kg,Fruits & Vegetables,Essential,2,40,30,3,2,False
+ITEM00669,ORD0206,PROD012,Sunflower Oil 1L,Staples,Important,1,150,128,3,0,False
+ITEM00670,ORD0206,PROD016,Namkeen 400g,Snacks,Discretionary,1,110,80,3,0,False
+ITEM00671,ORD0207,PROD002,Curd 400g,Dairy,Essential,1,45,37,1,0,False
+ITEM00672,ORD0207,PROD012,Sunflower Oil 1L,Staples,Important,2,150,128,0,0,True
+ITEM00673,ORD0207,PROD006,Apple 1kg,Fruits & Vegetables,Important,1,180,135,2,2,False
+ITEM00674,ORD0207,PROD005,Banana 1 dozen,Fruits & Vegetables,Essential,1,60,42,0,0,False
+ITEM00675,ORD0207,PROD001,Milk 1L,Dairy,Essential,2,68,58,0,0,False
+ITEM00676,ORD0208,PROD018,Cola 750ml,Beverages,Discretionary,1,45,32,1,0,False
+ITEM00677,ORD0208,PROD015,Chips,Snacks,Discretionary,1,30,20,0,0,False
+ITEM00678,ORD0209,PROD013,Bread,Bakery,Essential,1,50,38,0,0,False
+ITEM00679,ORD0209,PROD008,Tomato 1kg,Fruits & Vegetables,Essential,1,35,25,0,2,False
+ITEM00680,ORD0210,PROD007,Onion 1kg,Fruits & Vegetables,Essential,1,40,30,2,0,False
+ITEM00681,ORD0210,PROD023,Toothpaste,Personal Care,Essential,1,110,85,2,0,False
+ITEM00682,ORD0210,PROD013,Bread,Bakery,Essential,1,50,38,1,0,False
+ITEM00683,ORD0211,PROD017,Dark Chocolate,Snacks,Premium/non-essential,1,199,140,1,0,False
+ITEM00684,ORD0211,PROD020,Cold Coffee,Beverages,Premium/non-essential,1,90,60,1,0,False
+ITEM00685,ORD0212,PROD009,Rice 5kg,Staples,Essential,2,420,365,0,0,False
+ITEM00686,ORD0212,PROD008,Tomato 1kg,Fruits & Vegetables,Essential,1,35,25,0,0,False
+ITEM00687,ORD0212,PROD023,Toothpaste,Personal Care,Essential,2,110,85,0,0,False
+ITEM00688,ORD0212,PROD010,Atta 5kg,Staples,Essential,2,280,245,0,0,False
+ITEM00689,ORD0212,PROD001,Milk 1L,Dairy,Essential,3,68,58,2,1,False
+ITEM00690,ORD0213,PROD006,Apple 1kg,Fruits & Vegetables,Important,1,180,135,1,2,False
+ITEM00691,ORD0214,PROD015,Chips,Snacks,Discretionary,1,30,20,0,0,False
+ITEM00692,ORD0214,PROD010,Atta 5kg,Staples,Essential,1,280,245,1,0,False
+ITEM00693,ORD0215,PROD007,Onion 1kg,Fruits & Vegetables,Essential,1,40,30,1,0,False
+ITEM00694,ORD0215,PROD001,Milk 1L,Dairy,Essential,1,68,58,0,0,False
+ITEM00695,ORD0215,PROD003,Paneer 200g,Dairy,Important,1,95,76,1,2,False
+ITEM00696,ORD0216,PROD005,Banana 1 dozen,Fruits & Vegetables,Essential,3,60,42,2,0,False
+ITEM00697,ORD0216,PROD023,Toothpaste,Personal Care,Essential,1,110,85,1,0,False
+ITEM00698,ORD0216,PROD013,Bread,Bakery,Essential,1,50,38,0,0,False
+ITEM00699,ORD0216,PROD008,Tomato 1kg,Fruits & Vegetables,Essential,1,35,25,2,0,False
+ITEM00700,ORD0216,PROD011,Toor Dal 1kg,Staples,Important,2,160,136,0,0,False
+ITEM00701,ORD0216,PROD010,Atta 5kg,Staples,Essential,2,280,245,0,0,False
+ITEM00702,ORD0217,PROD018,Cola 750ml,Beverages,Discretionary,1,45,32,0,0,True
+ITEM00703,ORD0217,PROD001,Milk 1L,Dairy,Essential,2,68,58,1,2,False
+ITEM00704,ORD0217,PROD010,Atta 5kg,Staples,Essential,2,280,245,3,0,False
+ITEM00705,ORD0218,PROD013,Bread,Bakery,Essential,1,50,38,0,0,False
+ITEM00706,ORD0218,PROD008,Tomato 1kg,Fruits & Vegetables,Essential,1,35,25,0,0,False
+ITEM00707,ORD0218,PROD015,Chips,Snacks,Discretionary,2,30,20,1,0,False
+ITEM00708,ORD0219,PROD007,Onion 1kg,Fruits & Vegetables,Essential,2,40,30,0,0,False
+ITEM00709,ORD0219,PROD009,Rice 5kg,Staples,Essential,1,420,365,2,0,False
+ITEM00710,ORD0219,PROD011,Toor Dal 1kg,Staples,Important,3,160,136,1,0,False
+ITEM00711,ORD0220,PROD003,Paneer 200g,Dairy,Important,1,95,76,0,1,False
+ITEM00712,ORD0220,PROD007,Onion 1kg,Fruits & Vegetables,Essential,1,40,30,2,2,False
+ITEM00713,ORD0221,PROD015,Chips,Snacks,Discretionary,1,30,20,0,0,False
+ITEM00714,ORD0221,PROD013,Bread,Bakery,Essential,1,50,38,1,0,False
+ITEM00715,ORD0222,PROD005,Banana 1 dozen,Fruits & Vegetables,Essential,1,60,42,0,1,False
+ITEM00716,ORD0222,PROD006,Apple 1kg,Fruits & Vegetables,Important,1,180,135,3,1,False
+ITEM00717,ORD0223,PROD001,Milk 1L,Dairy,Essential,1,68,58,0,0,False
+ITEM00718,ORD0224,PROD017,Dark Chocolate,Snacks,Premium/non-essential,1,199,140,0,0,False
+ITEM00719,ORD0225,PROD007,Onion 1kg,Fruits & Vegetables,Essential,2,40,30,0,0,False
+ITEM00720,ORD0225,PROD008,Tomato 1kg,Fruits & Vegetables,Essential,2,35,25,3,1,False
+ITEM00721,ORD0225,PROD018,Cola 750ml,Beverages,Discretionary,1,45,32,0,0,False
+ITEM00722,ORD0226,PROD010,Atta 5kg,Staples,Essential,1,280,245,0,0,False
+ITEM00723,ORD0226,PROD006,Apple 1kg,Fruits & Vegetables,Important,1,180,135,0,2,False
+ITEM00724,ORD0226,PROD015,Chips,Snacks,Discretionary,1,30,20,2,0,False
+ITEM00725,ORD0226,PROD019,Orange Juice 1L,Beverages,Important,1,130,98,1,0,False
+ITEM00726,ORD0227,PROD010,Atta 5kg,Staples,Essential,1,280,245,3,0,False
+ITEM00727,ORD0228,PROD013,Bread,Bakery,Essential,1,50,38,0,1,False
+ITEM00728,ORD0229,PROD015,Chips,Snacks,Discretionary,2,30,20,3,0,False
+ITEM00729,ORD0229,PROD014,Cookies,Bakery,Discretionary,2,40,28,0,0,False
+ITEM00730,ORD0230,PROD012,Sunflower Oil 1L,Staples,Important,1,150,128,1,0,False
+ITEM00731,ORD0230,PROD009,Rice 5kg,Staples,Essential,3,420,365,3,0,False
+ITEM00732,ORD0230,PROD007,Onion 1kg,Fruits & Vegetables,Essential,1,40,30,1,0,False
+ITEM00733,ORD0231,PROD020,Cold Coffee,Beverages,Premium/non-essential,1,90,60,0,0,False
+ITEM00734,ORD0231,PROD001,Milk 1L,Dairy,Essential,1,68,58,0,0,False
+ITEM00735,ORD0231,PROD018,Cola 750ml,Beverages,Discretionary,3,45,32,0,0,False
+ITEM00736,ORD0232,PROD007,Onion 1kg,Fruits & Vegetables,Essential,2,40,30,2,0,False
+ITEM00737,ORD0232,PROD011,Toor Dal 1kg,Staples,Important,1,160,136,1,0,False
+ITEM00738,ORD0232,PROD019,Orange Juice 1L,Beverages,Important,2,130,98,0,0,False
+ITEM00739,ORD0232,PROD015,Chips,Snacks,Discretionary,1,30,20,2,0,False
+ITEM00740,ORD0232,PROD008,Tomato 1kg,Fruits & Vegetables,Essential,1,35,25,0,0,False
+ITEM00741,ORD0233,PROD013,Bread,Bakery,Essential,1,50,38,0,1,False
+ITEM00742,ORD0233,PROD001,Milk 1L,Dairy,Essential,2,68,58,2,0,False
+ITEM00743,ORD0233,PROD021,Soap (pack of 4),Personal Care,Important,3,160,120,0,0,False
+ITEM00744,ORD0234,PROD001,Milk 1L,Dairy,Essential,1,68,58,0,0,False
+ITEM00745,ORD0234,PROD009,Rice 5kg,Staples,Essential,1,420,365,0,0,False
+ITEM00746,ORD0235,PROD002,Curd 400g,Dairy,Essential,2,45,37,0,0,False
+ITEM00747,ORD0236,PROD007,Onion 1kg,Fruits & Vegetables,Essential,1,40,30,2,2,False
+ITEM00748,ORD0236,PROD005,Banana 1 dozen,Fruits & Vegetables,Essential,2,60,42,3,0,False
+ITEM00749,ORD0236,PROD018,Cola 750ml,Beverages,Discretionary,1,45,32,0,0,False
+ITEM00750,ORD0237,PROD013,Bread,Bakery,Essential,2,50,38,0,1,False
+ITEM00751,ORD0237,PROD002,Curd 400g,Dairy,Essential,1,45,37,0,2,False
+ITEM00752,ORD0237,PROD001,Milk 1L,Dairy,Essential,1,68,58,0,0,False
+ITEM00753,ORD0237,PROD020,Cold Coffee,Beverages,Premium/non-essential,2,90,60,3,0,False
+ITEM00754,ORD0237,PROD005,Banana 1 dozen,Fruits & Vegetables,Essential,1,60,42,1,0,False
+ITEM00755,ORD0237,PROD024,Face Wash,Personal Care,Premium/non-essential,3,250,170,0,0,False
+ITEM00756,ORD0238,PROD012,Sunflower Oil 1L,Staples,Important,1,150,128,1,0,False
+ITEM00757,ORD0238,PROD001,Milk 1L,Dairy,Essential,2,68,58,3,2,False
+ITEM00758,ORD0238,PROD002,Curd 400g,Dairy,Essential,1,45,37,3,0,False
+ITEM00759,ORD0238,PROD010,Atta 5kg,Staples,Essential,1,280,245,1,0,False
+ITEM00760,ORD0238,PROD014,Cookies,Bakery,Discretionary,1,40,28,0,2,False
+ITEM00761,ORD0239,PROD004,Imported Cheese,Dairy,Premium/non-essential,1,450,340,3,2,False
+ITEM00762,ORD0239,PROD023,Toothpaste,Personal Care,Essential,1,110,85,3,0,False
+ITEM00763,ORD0239,PROD022,Shampoo 340ml,Personal Care,Important,2,320,245,2,0,False
+ITEM00764,ORD0239,PROD001,Milk 1L,Dairy,Essential,1,68,58,0,2,False
+ITEM00765,ORD0240,PROD013,Bread,Bakery,Essential,2,50,38,1,0,False
+ITEM00766,ORD0240,PROD012,Sunflower Oil 1L,Staples,Important,1,150,128,1,0,False
+ITEM00767,ORD0240,PROD018,Cola 750ml,Beverages,Discretionary,2,45,32,3,0,False
+ITEM00768,ORD0240,PROD001,Milk 1L,Dairy,Essential,1,68,58,1,1,False
+ITEM00769,ORD0240,PROD008,Tomato 1kg,Fruits & Vegetables,Essential,1,35,25,0,0,False
+ITEM00770,ORD0240,PROD006,Apple 1kg,Fruits & Vegetables,Important,1,180,135,0,2,False
+ITEM00771,ORD0241,PROD006,Apple 1kg,Fruits & Vegetables,Important,1,180,135,0,0,False
+ITEM00772,ORD0241,PROD005,Banana 1 dozen,Fruits & Vegetables,Essential,1,60,42,0,0,False
+ITEM00773,ORD0241,PROD001,Milk 1L,Dairy,Essential,1,68,58,0,2,False
+ITEM00774,ORD0242,PROD010,Atta 5kg,Staples,Essential,2,280,245,0,0,False
+ITEM00775,ORD0242,PROD005,Banana 1 dozen,Fruits & Vegetables,Essential,1,60,42,1,1,False
+ITEM00776,ORD0242,PROD007,Onion 1kg,Fruits & Vegetables,Essential,1,40,30,3,0,False
+ITEM00777,ORD0242,PROD001,Milk 1L,Dairy,Essential,1,68,58,0,0,False
+ITEM00778,ORD0242,PROD015,Chips,Snacks,Discretionary,1,30,20,0,0,False
+ITEM00779,ORD0242,PROD012,Sunflower Oil 1L,Staples,Important,2,150,128,2,0,False
+ITEM00780,ORD0243,PROD015,Chips,Snacks,Discretionary,1,30,20,3,0,False
+ITEM00781,ORD0243,PROD006,Apple 1kg,Fruits & Vegetables,Important,1,180,135,2,0,False
+ITEM00782,ORD0243,PROD018,Cola 750ml,Beverages,Discretionary,1,45,32,0,0,False
+ITEM00783,ORD0243,PROD002,Curd 400g,Dairy,Essential,1,45,37,0,0,False
+ITEM00784,ORD0243,PROD007,Onion 1kg,Fruits & Vegetables,Essential,1,40,30,3,0,False
+ITEM00785,ORD0243,PROD001,Milk 1L,Dairy,Essential,1,68,58,2,1,False
+ITEM00786,ORD0244,PROD016,Namkeen 400g,Snacks,Discretionary,1,110,80,0,0,True
+ITEM00787,ORD0244,PROD007,Onion 1kg,Fruits & Vegetables,Essential,1,40,30,0,0,False
+ITEM00788,ORD0244,PROD017,Dark Chocolate,Snacks,Premium/non-essential,1,199,140,0,0,False
+ITEM00789,ORD0244,PROD001,Milk 1L,Dairy,Essential,1,68,58,0,0,False
+ITEM00790,ORD0245,PROD001,Milk 1L,Dairy,Essential,2,68,58,3,0,False
+ITEM00791,ORD0245,PROD020,Cold Coffee,Beverages,Premium/non-essential,3,90,60,2,0,False
+ITEM00792,ORD0245,PROD006,Apple 1kg,Fruits & Vegetables,Important,2,180,135,0,0,False
+ITEM00793,ORD0245,PROD005,Banana 1 dozen,Fruits & Vegetables,Essential,3,60,42,0,0,False
+ITEM00794,ORD0246,PROD022,Shampoo 340ml,Personal Care,Important,2,320,245,0,0,False
+ITEM00795,ORD0246,PROD018,Cola 750ml,Beverages,Discretionary,1,45,32,3,0,False
+ITEM00796,ORD0246,PROD003,Paneer 200g,Dairy,Important,1,95,76,2,0,False
+ITEM00797,ORD0246,PROD001,Milk 1L,Dairy,Essential,2,68,58,2,2,False
+ITEM00798,ORD0246,PROD008,Tomato 1kg,Fruits & Vegetables,Essential,3,35,25,1,0,False
+ITEM00799,ORD0247,PROD007,Onion 1kg,Fruits & Vegetables,Essential,1,40,30,2,0,False
+ITEM00800,ORD0247,PROD010,Atta 5kg,Staples,Essential,1,280,245,1,0,False
+ITEM00801,ORD0247,PROD002,Curd 400g,Dairy,Essential,1,45,37,0,0,True
+ITEM00802,ORD0247,PROD001,Milk 1L,Dairy,Essential,1,68,58,0,2,False
+ITEM00803,ORD0247,PROD008,Tomato 1kg,Fruits & Vegetables,Essential,3,35,25,0,1,False
+ITEM00804,ORD0247,PROD011,Toor Dal 1kg,Staples,Important,1,160,136,0,0,False
+ITEM00805,ORD0248,PROD015,Chips,Snacks,Discretionary,1,30,20,2,0,False
+ITEM00806,ORD0248,PROD019,Orange Juice 1L,Beverages,Important,1,130,98,3,0,False
+ITEM00807,ORD0248,PROD001,Milk 1L,Dairy,Essential,2,68,58,0,0,False
+ITEM00808,ORD0248,PROD005,Banana 1 dozen,Fruits & Vegetables,Essential,2,60,42,0,0,False
+ITEM00809,ORD0248,PROD016,Namkeen 400g,Snacks,Discretionary,1,110,80,2,0,False
+ITEM00810,ORD0248,PROD007,Onion 1kg,Fruits & Vegetables,Essential,2,40,30,1,0,False
+ITEM00811,ORD0249,PROD015,Chips,Snacks,Discretionary,2,30,20,0,0,False
+ITEM00812,ORD0249,PROD009,Rice 5kg,Staples,Essential,1,420,365,3,0,False
+ITEM00813,ORD0250,PROD007,Onion 1kg,Fruits & Vegetables,Essential,1,40,30,1,0,False
+ITEM00814,ORD0250,PROD021,Soap (pack of 4),Personal Care,Important,3,160,120,3,0,False
+ITEM00815,ORD0250,PROD001,Milk 1L,Dairy,Essential,1,68,58,0,2,False
+ITEM00816,ORD0251,PROD007,Onion 1kg,Fruits & Vegetables,Essential,3,40,30,1,0,False
+ITEM00817,ORD0251,PROD001,Milk 1L,Dairy,Essential,1,68,58,1,0,False
+ITEM00818,ORD0251,PROD006,Apple 1kg,Fruits & Vegetables,Important,1,180,135,0,0,False
+ITEM00819,ORD0252,PROD012,Sunflower Oil 1L,Staples,Important,1,150,128,1,0,False
+ITEM00820,ORD0252,PROD005,Banana 1 dozen,Fruits & Vegetables,Essential,2,60,42,0,2,False
+ITEM00821,ORD0252,PROD006,Apple 1kg,Fruits & Vegetables,Important,1,180,135,3,2,False
+ITEM00822,ORD0252,PROD011,Toor Dal 1kg,Staples,Important,1,160,136,0,0,False
+ITEM00823,ORD0253,PROD005,Banana 1 dozen,Fruits & Vegetables,Essential,1,60,42,2,0,False
+ITEM00824,ORD0253,PROD013,Bread,Bakery,Essential,1,50,38,0,1,False
+ITEM00825,ORD0253,PROD020,Cold Coffee,Beverages,Premium/non-essential,1,90,60,1,0,False
+ITEM00826,ORD0253,PROD014,Cookies,Bakery,Discretionary,1,40,28,0,0,True
+ITEM00827,ORD0253,PROD004,Imported Cheese,Dairy,Premium/non-essential,1,450,340,3,2,False
+ITEM00828,ORD0254,PROD021,Soap (pack of 4),Personal Care,Important,2,160,120,0,0,False
+ITEM00829,ORD0254,PROD002,Curd 400g,Dairy,Essential,1,45,37,0,0,False
+ITEM00830,ORD0255,PROD001,Milk 1L,Dairy,Essential,2,68,58,3,0,False
+ITEM00831,ORD0255,PROD013,Bread,Bakery,Essential,1,50,38,0,1,True
+ITEM00832,ORD0255,PROD009,Rice 5kg,Staples,Essential,2,420,365,0,0,False
+ITEM00833,ORD0256,PROD007,Onion 1kg,Fruits & Vegetables,Essential,1,40,30,2,2,False
+ITEM00834,ORD0256,PROD001,Milk 1L,Dairy,Essential,1,68,58,2,0,False
+ITEM00835,ORD0257,PROD013,Bread,Bakery,Essential,2,50,38,1,0,False
+ITEM00836,ORD0257,PROD001,Milk 1L,Dairy,Essential,2,68,58,2,0,False
+ITEM00837,ORD0257,PROD018,Cola 750ml,Beverages,Discretionary,1,45,32,0,0,False
+ITEM00838,ORD0257,PROD007,Onion 1kg,Fruits & Vegetables,Essential,2,40,30,3,2,False
+ITEM00839,ORD0258,PROD023,Toothpaste,Personal Care,Essential,2,110,85,0,0,False
+ITEM00840,ORD0258,PROD005,Banana 1 dozen,Fruits & Vegetables,Essential,1,60,42,0,1,False
+ITEM00841,ORD0258,PROD013,Bread,Bakery,Essential,1,50,38,1,0,False
+ITEM00842,ORD0259,PROD013,Bread,Bakery,Essential,3,50,38,3,0,False
+ITEM00843,ORD0259,PROD005,Banana 1 dozen,Fruits & Vegetables,Essential,2,60,42,0,1,False
+ITEM00844,ORD0259,PROD001,Milk 1L,Dairy,Essential,1,68,58,0,0,False
+ITEM00845,ORD0259,PROD018,Cola 750ml,Beverages,Discretionary,1,45,32,1,0,False
+ITEM00846,ORD0259,PROD006,Apple 1kg,Fruits & Vegetables,Important,1,180,135,3,0,False
+ITEM00847,ORD0259,PROD010,Atta 5kg,Staples,Essential,1,280,245,0,0,False
+ITEM00848,ORD0260,PROD018,Cola 750ml,Beverages,Discretionary,3,45,32,0,0,False
+ITEM00849,ORD0260,PROD008,Tomato 1kg,Fruits & Vegetables,Essential,1,35,25,1,0,False
+ITEM00850,ORD0261,PROD007,Onion 1kg,Fruits & Vegetables,Essential,1,40,30,2,1,False
+ITEM00851,ORD0261,PROD006,Apple 1kg,Fruits & Vegetables,Important,1,180,135,3,0,False
+ITEM00852,ORD0262,PROD007,Onion 1kg,Fruits & Vegetables,Essential,1,40,30,0,2,False
+ITEM00853,ORD0262,PROD001,Milk 1L,Dairy,Essential,2,68,58,3,2,False
+ITEM00854,ORD0262,PROD020,Cold Coffee,Beverages,Premium/non-essential,1,90,60,1,0,False
+ITEM00855,ORD0262,PROD011,Toor Dal 1kg,Staples,Important,2,160,136,0,0,False
+ITEM00856,ORD0262,PROD003,Paneer 200g,Dairy,Important,3,95,76,0,2,False
+ITEM00857,ORD0263,PROD013,Bread,Bakery,Essential,3,50,38,2,0,False
+ITEM00858,ORD0263,PROD020,Cold Coffee,Beverages,Premium/non-essential,1,90,60,1,0,False
+ITEM00859,ORD0263,PROD007,Onion 1kg,Fruits & Vegetables,Essential,1,40,30,2,2,False
+ITEM00860,ORD0263,PROD011,Toor Dal 1kg,Staples,Important,1,160,136,3,0,False
+ITEM00861,ORD0264,PROD001,Milk 1L,Dairy,Essential,2,68,58,2,0,False
+ITEM00862,ORD0265,PROD003,Paneer 200g,Dairy,Important,2,95,76,0,0,False
+ITEM00863,ORD0266,PROD021,Soap (pack of 4),Personal Care,Important,2,160,120,0,0,False
+ITEM00864,ORD0266,PROD013,Bread,Bakery,Essential,1,50,38,0,0,False
+ITEM00865,ORD0267,PROD001,Milk 1L,Dairy,Essential,1,68,58,0,0,False
+ITEM00866,ORD0267,PROD007,Onion 1kg,Fruits & Vegetables,Essential,2,40,30,3,0,True
+ITEM00867,ORD0268,PROD001,Milk 1L,Dairy,Essential,1,68,58,1,0,False
+ITEM00868,ORD0268,PROD016,Namkeen 400g,Snacks,Discretionary,1,110,80,2,0,False
+ITEM00869,ORD0269,PROD018,Cola 750ml,Beverages,Discretionary,1,45,32,3,0,False
+ITEM00870,ORD0269,PROD015,Chips,Snacks,Discretionary,3,30,20,1,0,False
+ITEM00871,ORD0269,PROD014,Cookies,Bakery,Discretionary,1,40,28,0,0,False
+ITEM00872,ORD0269,PROD001,Milk 1L,Dairy,Essential,1,68,58,0,0,False
+ITEM00873,ORD0269,PROD009,Rice 5kg,Staples,Essential,2,420,365,0,0,False
+ITEM00874,ORD0270,PROD015,Chips,Snacks,Discretionary,1,30,20,2,0,False
+ITEM00875,ORD0270,PROD006,Apple 1kg,Fruits & Vegetables,Important,1,180,135,3,2,False
+ITEM00876,ORD0270,PROD004,Imported Cheese,Dairy,Premium/non-essential,1,450,340,3,1,False
+ITEM00877,ORD0271,PROD006,Apple 1kg,Fruits & Vegetables,Important,1,180,135,3,0,False
+ITEM00878,ORD0272,PROD002,Curd 400g,Dairy,Essential,1,45,37,1,0,False
+ITEM00879,ORD0272,PROD021,Soap (pack of 4),Personal Care,Important,1,160,120,3,0,False
+ITEM00880,ORD0272,PROD017,Dark Chocolate,Snacks,Premium/non-essential,2,199,140,0,0,False
+ITEM00881,ORD0273,PROD002,Curd 400g,Dairy,Essential,1,45,37,3,0,False
+ITEM00882,ORD0273,PROD014,Cookies,Bakery,Discretionary,2,40,28,1,2,False
+ITEM00883,ORD0273,PROD018,Cola 750ml,Beverages,Discretionary,3,45,32,3,0,False
+ITEM00884,ORD0273,PROD020,Cold Coffee,Beverages,Premium/non-essential,1,90,60,0,0,False
+ITEM00885,ORD0274,PROD018,Cola 750ml,Beverages,Discretionary,2,45,32,2,0,False
+ITEM00886,ORD0274,PROD001,Milk 1L,Dairy,Essential,2,68,58,0,0,False
+ITEM00887,ORD0274,PROD020,Cold Coffee,Beverages,Premium/non-essential,2,90,60,0,0,False
+ITEM00888,ORD0274,PROD006,Apple 1kg,Fruits & Vegetables,Important,1,180,135,3,1,False
+ITEM00889,ORD0275,PROD012,Sunflower Oil 1L,Staples,Important,1,150,128,0,0,False
+ITEM00890,ORD0275,PROD022,Shampoo 340ml,Personal Care,Important,1,320,245,2,0,False
+ITEM00891,ORD0275,PROD013,Bread,Bakery,Essential,2,50,38,1,2,False
+ITEM00892,ORD0275,PROD007,Onion 1kg,Fruits & Vegetables,Essential,2,40,30,0,0,False
+ITEM00893,ORD0276,PROD001,Milk 1L,Dairy,Essential,2,68,58,0,1,False
+ITEM00894,ORD0276,PROD012,Sunflower Oil 1L,Staples,Important,1,150,128,3,0,False
+ITEM00895,ORD0276,PROD007,Onion 1kg,Fruits & Vegetables,Essential,2,40,30,0,0,False
+ITEM00896,ORD0276,PROD024,Face Wash,Personal Care,Premium/non-essential,1,250,170,2,0,False
+ITEM00897,ORD0277,PROD003,Paneer 200g,Dairy,Important,1,95,76,0,1,False
+ITEM00898,ORD0277,PROD010,Atta 5kg,Staples,Essential,1,280,245,2,0,False
+ITEM00899,ORD0277,PROD016,Namkeen 400g,Snacks,Discretionary,2,110,80,0,0,False
+ITEM00900,ORD0278,PROD006,Apple 1kg,Fruits & Vegetables,Important,1,180,135,2,0,False
+ITEM00901,ORD0278,PROD019,Orange Juice 1L,Beverages,Important,2,130,98,0,0,False
+ITEM00902,ORD0278,PROD024,Face Wash,Personal Care,Premium/non-essential,1,250,170,0,0,False
+ITEM00903,ORD0279,PROD007,Onion 1kg,Fruits & Vegetables,Essential,1,40,30,0,2,False
+ITEM00904,ORD0279,PROD001,Milk 1L,Dairy,Essential,3,68,58,3,2,False
+ITEM00905,ORD0279,PROD005,Banana 1 dozen,Fruits & Vegetables,Essential,1,60,42,3,2,False
+ITEM00906,ORD0279,PROD008,Tomato 1kg,Fruits & Vegetables,Essential,1,35,25,1,0,False
+ITEM00907,ORD0279,PROD013,Bread,Bakery,Essential,2,50,38,1,0,False
+ITEM00908,ORD0280,PROD023,Toothpaste,Personal Care,Essential,1,110,85,0,0,False
+ITEM00909,ORD0281,PROD001,Milk 1L,Dairy,Essential,1,68,58,1,0,False
+ITEM00910,ORD0282,PROD001,Milk 1L,Dairy,Essential,1,68,58,3,0,False
+ITEM00911,ORD0282,PROD014,Cookies,Bakery,Discretionary,3,40,28,1,1,False
+ITEM00912,ORD0282,PROD023,Toothpaste,Personal Care,Essential,3,110,85,2,0,False
+ITEM00913,ORD0282,PROD005,Banana 1 dozen,Fruits & Vegetables,Essential,2,60,42,0,0,False
+ITEM00914,ORD0283,PROD020,Cold Coffee,Beverages,Premium/non-essential,1,90,60,1,0,False
+ITEM00915,ORD0283,PROD016,Namkeen 400g,Snacks,Discretionary,3,110,80,0,0,False
+ITEM00916,ORD0284,PROD013,Bread,Bakery,Essential,1,50,38,1,0,False
+ITEM00917,ORD0284,PROD018,Cola 750ml,Beverages,Discretionary,1,45,32,3,0,False
+ITEM00918,ORD0284,PROD009,Rice 5kg,Staples,Essential,1,420,365,0,0,False
+ITEM00919,ORD0284,PROD004,Imported Cheese,Dairy,Premium/non-essential,1,450,340,0,0,True
+ITEM00920,ORD0284,PROD001,Milk 1L,Dairy,Essential,1,68,58,1,0,False
+ITEM00921,ORD0284,PROD021,Soap (pack of 4),Personal Care,Important,3,160,120,3,0,False
+ITEM00922,ORD0285,PROD007,Onion 1kg,Fruits & Vegetables,Essential,1,40,30,0,1,False
+ITEM00923,ORD0285,PROD001,Milk 1L,Dairy,Essential,1,68,58,0,0,True
+ITEM00924,ORD0286,PROD008,Tomato 1kg,Fruits & Vegetables,Essential,2,35,25,0,0,False
+ITEM00925,ORD0286,PROD007,Onion 1kg,Fruits & Vegetables,Essential,1,40,30,1,0,False
+ITEM00926,ORD0287,PROD015,Chips,Snacks,Discretionary,1,30,20,3,0,False
+ITEM00927,ORD0287,PROD018,Cola 750ml,Beverages,Discretionary,1,45,32,0,0,False
+ITEM00928,ORD0288,PROD008,Tomato 1kg,Fruits & Vegetables,Essential,1,35,25,3,1,False
+ITEM00929,ORD0289,PROD018,Cola 750ml,Beverages,Discretionary,1,45,32,0,0,False
+ITEM00930,ORD0289,PROD013,Bread,Bakery,Essential,1,50,38,0,0,False
+ITEM00931,ORD0290,PROD007,Onion 1kg,Fruits & Vegetables,Essential,3,40,30,3,0,False
+ITEM00932,ORD0291,PROD006,Apple 1kg,Fruits & Vegetables,Important,2,180,135,0,0,False
+ITEM00933,ORD0291,PROD001,Milk 1L,Dairy,Essential,2,68,58,3,1,False
+ITEM00934,ORD0291,PROD013,Bread,Bakery,Essential,1,50,38,3,0,False
+ITEM00935,ORD0292,PROD006,Apple 1kg,Fruits & Vegetables,Important,1,180,135,0,0,False
+ITEM00936,ORD0292,PROD008,Tomato 1kg,Fruits & Vegetables,Essential,1,35,25,3,0,False
+ITEM00937,ORD0292,PROD015,Chips,Snacks,Discretionary,2,30,20,2,0,False
+ITEM00938,ORD0293,PROD001,Milk 1L,Dairy,Essential,1,68,58,3,0,False
+ITEM00939,ORD0294,PROD012,Sunflower Oil 1L,Staples,Important,1,150,128,2,0,False
+ITEM00940,ORD0294,PROD001,Milk 1L,Dairy,Essential,1,68,58,0,0,False
+ITEM00941,ORD0294,PROD020,Cold Coffee,Beverages,Premium/non-essential,1,90,60,0,0,False
+ITEM00942,ORD0295,PROD001,Milk 1L,Dairy,Essential,1,68,58,0,0,False
+ITEM00943,ORD0295,PROD013,Bread,Bakery,Essential,2,50,38,2,0,False
+ITEM00944,ORD0296,PROD020,Cold Coffee,Beverages,Premium/non-essential,1,90,60,1,0,False
+ITEM00945,ORD0296,PROD011,Toor Dal 1kg,Staples,Important,1,160,136,2,0,False
+ITEM00946,ORD0296,PROD014,Cookies,Bakery,Discretionary,2,40,28,1,0,False
+ITEM00947,ORD0296,PROD013,Bread,Bakery,Essential,2,50,38,1,0,False
+ITEM00948,ORD0296,PROD021,Soap (pack of 4),Personal Care,Important,1,160,120,1,0,False
+ITEM00949,ORD0296,PROD005,Banana 1 dozen,Fruits & Vegetables,Essential,1,60,42,0,0,False
+ITEM00950,ORD0296,PROD012,Sunflower Oil 1L,Staples,Important,3,150,128,0,0,False
+ITEM00951,ORD0297,PROD009,Rice 5kg,Staples,Essential,2,420,365,0,0,False
+ITEM00952,ORD0298,PROD015,Chips,Snacks,Discretionary,1,30,20,3,0,False
+ITEM00953,ORD0299,PROD001,Milk 1L,Dairy,Essential,1,68,58,0,1,False
+ITEM00954,ORD0300,PROD002,Curd 400g,Dairy,Essential,1,45,37,0,0,False
+ITEM00955,ORD0301,PROD013,Bread,Bakery,Essential,2,50,38,0,0,False
+ITEM00956,ORD0301,PROD006,Apple 1kg,Fruits & Vegetables,Important,1,180,135,0,0,False
+ITEM00957,ORD0302,PROD005,Banana 1 dozen,Fruits & Vegetables,Essential,1,60,42,3,0,False
+ITEM00958,ORD0302,PROD001,Milk 1L,Dairy,Essential,1,68,58,0,2,False
+ITEM00959,ORD0302,PROD024,Face Wash,Personal Care,Premium/non-essential,1,250,170,2,0,False
+ITEM00960,ORD0302,PROD003,Paneer 200g,Dairy,Important,1,95,76,2,1,False
+ITEM00961,ORD0302,PROD007,Onion 1kg,Fruits & Vegetables,Essential,1,40,30,2,2,False
+ITEM00962,ORD0302,PROD006,Apple 1kg,Fruits & Vegetables,Important,1,180,135,3,2,False
+ITEM00963,ORD0303,PROD015,Chips,Snacks,Discretionary,3,30,20,1,0,False
+ITEM00964,ORD0303,PROD002,Curd 400g,Dairy,Essential,2,45,37,0,2,False
+ITEM00965,ORD0303,PROD008,Tomato 1kg,Fruits & Vegetables,Essential,3,35,25,3,0,False
+ITEM00966,ORD0303,PROD017,Dark Chocolate,Snacks,Premium/non-essential,1,199,140,1,0,False
+ITEM00967,ORD0303,PROD010,Atta 5kg,Staples,Essential,2,280,245,3,0,False
+ITEM00968,ORD0304,PROD014,Cookies,Bakery,Discretionary,1,40,28,0,0,False
+ITEM00969,ORD0304,PROD008,Tomato 1kg,Fruits & Vegetables,Essential,1,35,25,2,0,False
+ITEM00970,ORD0304,PROD013,Bread,Bakery,Essential,1,50,38,1,2,False
+ITEM00971,ORD0305,PROD015,Chips,Snacks,Discretionary,1,30,20,3,0,False
+ITEM00972,ORD0305,PROD007,Onion 1kg,Fruits & Vegetables,Essential,1,40,30,3,0,False
+ITEM00973,ORD0305,PROD001,Milk 1L,Dairy,Essential,1,68,58,0,2,False
+ITEM00974,ORD0305,PROD016,Namkeen 400g,Snacks,Discretionary,1,110,80,0,0,False
+ITEM00975,ORD0305,PROD023,Toothpaste,Personal Care,Essential,1,110,85,0,0,True
+ITEM00976,ORD0305,PROD012,Sunflower Oil 1L,Staples,Important,1,150,128,2,0,False
+ITEM00977,ORD0306,PROD006,Apple 1kg,Fruits & Vegetables,Important,3,180,135,0,0,False
+ITEM00978,ORD0307,PROD008,Tomato 1kg,Fruits & Vegetables,Essential,2,35,25,0,2,False
+ITEM00979,ORD0307,PROD018,Cola 750ml,Beverages,Discretionary,2,45,32,0,0,False
+ITEM00980,ORD0307,PROD001,Milk 1L,Dairy,Essential,2,68,58,3,0,False
+ITEM00981,ORD0307,PROD002,Curd 400g,Dairy,Essential,1,45,37,3,1,False
+ITEM00982,ORD0308,PROD011,Toor Dal 1kg,Staples,Important,2,160,136,0,0,False
+ITEM00983,ORD0308,PROD024,Face Wash,Personal Care,Premium/non-essential,1,250,170,0,0,False
+ITEM00984,ORD0308,PROD001,Milk 1L,Dairy,Essential,1,68,58,0,1,False
+ITEM00985,ORD0308,PROD015,Chips,Snacks,Discretionary,1,30,20,0,0,False
+ITEM00986,ORD0308,PROD006,Apple 1kg,Fruits & Vegetables,Important,1,180,135,1,0,False
+ITEM00987,ORD0308,PROD018,Cola 750ml,Beverages,Discretionary,1,45,32,0,0,False
+ITEM00988,ORD0309,PROD013,Bread,Bakery,Essential,1,50,38,3,0,False
+ITEM00989,ORD0309,PROD009,Rice 5kg,Staples,Essential,1,420,365,3,0,False
+ITEM00990,ORD0310,PROD008,Tomato 1kg,Fruits & Vegetables,Essential,1,35,25,2,0,False
+ITEM00991,ORD0310,PROD001,Milk 1L,Dairy,Essential,2,68,58,0,0,False
+ITEM00992,ORD0310,PROD014,Cookies,Bakery,Discretionary,1,40,28,1,0,False
+ITEM00993,ORD0310,PROD020,Cold Coffee,Beverages,Premium/non-essential,1,90,60,0,0,False
+ITEM00994,ORD0310,PROD015,Chips,Snacks,Discretionary,2,30,20,0,0,False
+ITEM00995,ORD0310,PROD003,Paneer 200g,Dairy,Important,1,95,76,1,0,False
+ITEM00996,ORD0310,PROD006,Apple 1kg,Fruits & Vegetables,Important,1,180,135,0,2,False
+ITEM00997,ORD0311,PROD001,Milk 1L,Dairy,Essential,1,68,58,0,0,False
+ITEM00998,ORD0311,PROD018,Cola 750ml,Beverages,Discretionary,3,45,32,1,0,False
+ITEM00999,ORD0312,PROD013,Bread,Bakery,Essential,2,50,38,3,2,False
+ITEM01000,ORD0313,PROD018,Cola 750ml,Beverages,Discretionary,2,45,32,0,0,False
+ITEM01001,ORD0313,PROD013,Bread,Bakery,Essential,1,50,38,0,0,False
+ITEM01002,ORD0313,PROD011,Toor Dal 1kg,Staples,Important,1,160,136,0,0,False
+ITEM01003,ORD0313,PROD001,Milk 1L,Dairy,Essential,1,68,58,0,0,False
+ITEM01004,ORD0313,PROD015,Chips,Snacks,Discretionary,2,30,20,3,0,False
+ITEM01005,ORD0313,PROD003,Paneer 200g,Dairy,Important,3,95,76,1,0,False
+ITEM01006,ORD0314,PROD005,Banana 1 dozen,Fruits & Vegetables,Essential,2,60,42,0,0,False
+ITEM01007,ORD0314,PROD013,Bread,Bakery,Essential,1,50,38,1,0,False
+ITEM01008,ORD0314,PROD020,Cold Coffee,Beverages,Premium/non-essential,2,90,60,2,0,False
+ITEM01009,ORD0314,PROD018,Cola 750ml,Beverages,Discretionary,1,45,32,2,0,False
+ITEM01010,ORD0314,PROD024,Face Wash,Personal Care,Premium/non-essential,2,250,170,1,0,False
+ITEM01011,ORD0315,PROD005,Banana 1 dozen,Fruits & Vegetables,Essential,3,60,42,1,2,False
+ITEM01012,ORD0315,PROD013,Bread,Bakery,Essential,3,50,38,1,0,True
+ITEM01013,ORD0315,PROD006,Apple 1kg,Fruits & Vegetables,Important,1,180,135,0,1,False
+ITEM01014,ORD0316,PROD007,Onion 1kg,Fruits & Vegetables,Essential,2,40,30,0,1,False
+ITEM01015,ORD0316,PROD006,Apple 1kg,Fruits & Vegetables,Important,1,180,135,1,2,False
+ITEM01016,ORD0316,PROD002,Curd 400g,Dairy,Essential,2,45,37,0,0,False
+ITEM01017,ORD0316,PROD005,Banana 1 dozen,Fruits & Vegetables,Essential,1,60,42,1,0,False
+ITEM01018,ORD0317,PROD005,Banana 1 dozen,Fruits & Vegetables,Essential,1,60,42,2,0,False
+ITEM01019,ORD0317,PROD019,Orange Juice 1L,Beverages,Important,2,130,98,1,0,False
+ITEM01020,ORD0318,PROD007,Onion 1kg,Fruits & Vegetables,Essential,1,40,30,0,0,False
+ITEM01021,ORD0318,PROD017,Dark Chocolate,Snacks,Premium/non-essential,1,199,140,3,0,False
+ITEM01022,ORD0318,PROD008,Tomato 1kg,Fruits & Vegetables,Essential,2,35,25,3,0,False
+ITEM01023,ORD0319,PROD009,Rice 5kg,Staples,Essential,1,420,365,0,0,False
+ITEM01024,ORD0320,PROD021,Soap (pack of 4),Personal Care,Important,1,160,120,3,0,False
+ITEM01025,ORD0320,PROD007,Onion 1kg,Fruits & Vegetables,Essential,1,40,30,1,0,False
+ITEM01026,ORD0320,PROD010,Atta 5kg,Staples,Essential,1,280,245,3,0,False
+ITEM01027,ORD0321,PROD006,Apple 1kg,Fruits & Vegetables,Important,1,180,135,0,1,False
+ITEM01028,ORD0321,PROD001,Milk 1L,Dairy,Essential,2,68,58,0,0,False
+ITEM01029,ORD0322,PROD001,Milk 1L,Dairy,Essential,1,68,58,0,0,True
+ITEM01030,ORD0322,PROD013,Bread,Bakery,Essential,2,50,38,3,0,False
+ITEM01031,ORD0323,PROD018,Cola 750ml,Beverages,Discretionary,1,45,32,0,0,False
+ITEM01032,ORD0323,PROD001,Milk 1L,Dairy,Essential,1,68,58,0,0,False
+ITEM01033,ORD0323,PROD008,Tomato 1kg,Fruits & Vegetables,Essential,1,35,25,0,1,False
+ITEM01034,ORD0323,PROD015,Chips,Snacks,Discretionary,1,30,20,2,0,True
+ITEM01035,ORD0323,PROD006,Apple 1kg,Fruits & Vegetables,Important,1,180,135,2,0,False
+ITEM01036,ORD0324,PROD001,Milk 1L,Dairy,Essential,1,68,58,0,0,False
+ITEM01037,ORD0324,PROD015,Chips,Snacks,Discretionary,3,30,20,1,0,False
+ITEM01038,ORD0325,PROD004,Imported Cheese,Dairy,Premium/non-essential,1,450,340,0,0,False
+ITEM01039,ORD0325,PROD001,Milk 1L,Dairy,Essential,1,68,58,0,0,False
+ITEM01040,ORD0325,PROD014,Cookies,Bakery,Discretionary,2,40,28,1,0,False
+ITEM01041,ORD0325,PROD016,Namkeen 400g,Snacks,Discretionary,3,110,80,2,0,False
+ITEM01042,ORD0325,PROD010,Atta 5kg,Staples,Essential,1,280,245,0,0,False
+ITEM01043,ORD0325,PROD013,Bread,Bakery,Essential,2,50,38,1,2,False
+ITEM01044,ORD0326,PROD013,Bread,Bakery,Essential,1,50,38,0,2,False
+ITEM01045,ORD0326,PROD015,Chips,Snacks,Discretionary,2,30,20,0,0,False
+ITEM01046,ORD0326,PROD003,Paneer 200g,Dairy,Important,1,95,76,2,1,False
+ITEM01047,ORD0326,PROD001,Milk 1L,Dairy,Essential,1,68,58,0,2,False
+ITEM01048,ORD0326,PROD022,Shampoo 340ml,Personal Care,Important,1,320,245,2,0,False
+ITEM01049,ORD0327,PROD018,Cola 750ml,Beverages,Discretionary,1,45,32,0,0,False
+ITEM01050,ORD0327,PROD013,Bread,Bakery,Essential,1,50,38,1,0,False
+ITEM01051,ORD0328,PROD013,Bread,Bakery,Essential,2,50,38,1,0,False
+ITEM01052,ORD0329,PROD011,Toor Dal 1kg,Staples,Important,1,160,136,1,0,False
+ITEM01053,ORD0329,PROD005,Banana 1 dozen,Fruits & Vegetables,Essential,2,60,42,3,0,False
+ITEM01054,ORD0329,PROD010,Atta 5kg,Staples,Essential,1,280,245,0,0,False
+ITEM01055,ORD0329,PROD018,Cola 750ml,Beverages,Discretionary,1,45,32,2,0,False
+ITEM01056,ORD0329,PROD014,Cookies,Bakery,Discretionary,1,40,28,0,1,False
+ITEM01057,ORD0330,PROD018,Cola 750ml,Beverages,Discretionary,1,45,32,0,0,False
+ITEM01058,ORD0330,PROD002,Curd 400g,Dairy,Essential,1,45,37,0,1,False
+ITEM01059,ORD0330,PROD015,Chips,Snacks,Discretionary,1,30,20,0,0,False
+ITEM01060,ORD0330,PROD001,Milk 1L,Dairy,Essential,1,68,58,0,0,False
+ITEM01061,ORD0330,PROD007,Onion 1kg,Fruits & Vegetables,Essential,2,40,30,0,0,False
+ITEM01062,ORD0330,PROD008,Tomato 1kg,Fruits & Vegetables,Essential,1,35,25,2,0,False
+ITEM01063,ORD0331,PROD001,Milk 1L,Dairy,Essential,1,68,58,3,2,False
+ITEM01064,ORD0331,PROD023,Toothpaste,Personal Care,Essential,1,110,85,3,0,False
+ITEM01065,ORD0331,PROD018,Cola 750ml,Beverages,Discretionary,3,45,32,1,0,False
+ITEM01066,ORD0331,PROD013,Bread,Bakery,Essential,3,50,38,3,2,False
+ITEM01067,ORD0331,PROD002,Curd 400g,Dairy,Essential,3,45,37,2,0,False
+ITEM01068,ORD0331,PROD009,Rice 5kg,Staples,Essential,2,420,365,0,0,False
+ITEM01069,ORD0332,PROD008,Tomato 1kg,Fruits & Vegetables,Essential,2,35,25,0,0,False
+ITEM01070,ORD0332,PROD002,Curd 400g,Dairy,Essential,1,45,37,2,0,False
+ITEM01071,ORD0332,PROD022,Shampoo 340ml,Personal Care,Important,1,320,245,1,0,False
+ITEM01072,ORD0332,PROD013,Bread,Bakery,Essential,2,50,38,0,0,False
+ITEM01073,ORD0332,PROD006,Apple 1kg,Fruits & Vegetables,Important,2,180,135,2,2,False
+ITEM01074,ORD0332,PROD005,Banana 1 dozen,Fruits & Vegetables,Essential,1,60,42,0,2,False
+ITEM01075,ORD0333,PROD005,Banana 1 dozen,Fruits & Vegetables,Essential,1,60,42,0,0,False
+ITEM01076,ORD0334,PROD015,Chips,Snacks,Discretionary,1,30,20,2,0,False
+ITEM01077,ORD0334,PROD017,Dark Chocolate,Snacks,Premium/non-essential,1,199,140,3,0,False
+ITEM01078,ORD0335,PROD011,Toor Dal 1kg,Staples,Important,2,160,136,0,0,False
+ITEM01079,ORD0335,PROD007,Onion 1kg,Fruits & Vegetables,Essential,1,40,30,1,2,True
+ITEM01080,ORD0335,PROD013,Bread,Bakery,Essential,2,50,38,2,0,False
+ITEM01081,ORD0335,PROD019,Orange Juice 1L,Beverages,Important,1,130,98,0,0,False
+ITEM01082,ORD0336,PROD010,Atta 5kg,Staples,Essential,2,280,245,3,0,False
+ITEM01083,ORD0336,PROD022,Shampoo 340ml,Personal Care,Important,1,320,245,0,0,False
+ITEM01084,ORD0336,PROD002,Curd 400g,Dairy,Essential,3,45,37,1,1,False
+ITEM01085,ORD0337,PROD005,Banana 1 dozen,Fruits & Vegetables,Essential,1,60,42,3,1,False
+ITEM01086,ORD0337,PROD008,Tomato 1kg,Fruits & Vegetables,Essential,1,35,25,0,0,False
+ITEM01087,ORD0337,PROD003,Paneer 200g,Dairy,Important,2,95,76,0,0,False
+ITEM01088,ORD0337,PROD018,Cola 750ml,Beverages,Discretionary,2,45,32,0,0,False
+ITEM01089,ORD0337,PROD012,Sunflower Oil 1L,Staples,Important,1,150,128,3,0,False
+ITEM01090,ORD0338,PROD013,Bread,Bakery,Essential,2,50,38,1,0,False
+ITEM01091,ORD0339,PROD013,Bread,Bakery,Essential,1,50,38,3,1,False
+ITEM01092,ORD0340,PROD013,Bread,Bakery,Essential,1,50,38,2,0,False
+ITEM01093,ORD0340,PROD005,Banana 1 dozen,Fruits & Vegetables,Essential,2,60,42,0,0,True
+ITEM01094,ORD0340,PROD014,Cookies,Bakery,Discretionary,2,40,28,0,0,False
+ITEM01095,ORD0341,PROD023,Toothpaste,Personal Care,Essential,1,110,85,0,0,False
+ITEM01096,ORD0341,PROD020,Cold Coffee,Beverages,Premium/non-essential,2,90,60,0,0,False
+ITEM01097,ORD0342,PROD003,Paneer 200g,Dairy,Important,2,95,76,0,0,False
+ITEM01098,ORD0342,PROD002,Curd 400g,Dairy,Essential,1,45,37,3,0,False
+ITEM01099,ORD0343,PROD007,Onion 1kg,Fruits & Vegetables,Essential,1,40,30,0,0,False
+ITEM01100,ORD0343,PROD013,Bread,Bakery,Essential,1,50,38,0,1,False
+ITEM01101,ORD0343,PROD010,Atta 5kg,Staples,Essential,2,280,245,0,0,False
+ITEM01102,ORD0344,PROD009,Rice 5kg,Staples,Essential,1,420,365,2,0,False
+ITEM01103,ORD0344,PROD012,Sunflower Oil 1L,Staples,Important,2,150,128,0,0,False
+ITEM01104,ORD0345,PROD019,Orange Juice 1L,Beverages,Important,1,130,98,2,0,False
+ITEM01105,ORD0345,PROD001,Milk 1L,Dairy,Essential,2,68,58,0,0,False
+ITEM01106,ORD0345,PROD008,Tomato 1kg,Fruits & Vegetables,Essential,3,35,25,2,2,False
+ITEM01107,ORD0345,PROD016,Namkeen 400g,Snacks,Discretionary,1,110,80,2,0,False
+ITEM01108,ORD0346,PROD003,Paneer 200g,Dairy,Important,1,95,76,1,0,False
+ITEM01109,ORD0346,PROD012,Sunflower Oil 1L,Staples,Important,1,150,128,0,0,False
+ITEM01110,ORD0346,PROD007,Onion 1kg,Fruits & Vegetables,Essential,1,40,30,0,0,False
+ITEM01111,ORD0346,PROD013,Bread,Bakery,Essential,2,50,38,0,0,False
+ITEM01112,ORD0347,PROD001,Milk 1L,Dairy,Essential,1,68,58,0,0,False
+ITEM01113,ORD0347,PROD008,Tomato 1kg,Fruits & Vegetables,Essential,2,35,25,0,0,False
+ITEM01114,ORD0348,PROD005,Banana 1 dozen,Fruits & Vegetables,Essential,1,60,42,0,0,False
+ITEM01115,ORD0348,PROD013,Bread,Bakery,Essential,2,50,38,2,0,False
+ITEM01116,ORD0348,PROD009,Rice 5kg,Staples,Essential,1,420,365,0,0,False
+ITEM01117,ORD0348,PROD014,Cookies,Bakery,Discretionary,1,40,28,0,2,False
+ITEM01118,ORD0349,PROD005,Banana 1 dozen,Fruits & Vegetables,Essential,2,60,42,1,0,True
+ITEM01119,ORD0349,PROD022,Shampoo 340ml,Personal Care,Important,1,320,245,1,0,False
+ITEM01120,ORD0349,PROD001,Milk 1L,Dairy,Essential,1,68,58,0,2,False
+ITEM01121,ORD0350,PROD008,Tomato 1kg,Fruits & Vegetables,Essential,1,35,25,1,2,False
+ITEM01122,ORD0350,PROD014,Cookies,Bakery,Discretionary,1,40,28,2,0,False
+ITEM01123,ORD0350,PROD015,Chips,Snacks,Discretionary,2,30,20,2,0,False
+ITEM01124,ORD0350,PROD001,Milk 1L,Dairy,Essential,3,68,58,1,2,False
+ITEM01125,ORD0351,PROD005,Banana 1 dozen,Fruits & Vegetables,Essential,2,60,42,0,0,False
+ITEM01126,ORD0351,PROD013,Bread,Bakery,Essential,2,50,38,0,0,False
+ITEM01127,ORD0352,PROD003,Paneer 200g,Dairy,Important,2,95,76,0,0,False
+ITEM01128,ORD0353,PROD014,Cookies,Bakery,Discretionary,1,40,28,3,0,False
+ITEM01129,ORD0354,PROD016,Namkeen 400g,Snacks,Discretionary,1,110,80,0,0,False
+ITEM01130,ORD0354,PROD007,Onion 1kg,Fruits & Vegetables,Essential,1,40,30,0,0,False
+ITEM01131,ORD0355,PROD014,Cookies,Bakery,Discretionary,2,40,28,3,0,False
+ITEM01132,ORD0355,PROD015,Chips,Snacks,Discretionary,1,30,20,2,0,True
+ITEM01133,ORD0356,PROD013,Bread,Bakery,Essential,1,50,38,2,0,False
+ITEM01134,ORD0356,PROD009,Rice 5kg,Staples,Essential,1,420,365,0,0,False
+ITEM01135,ORD0356,PROD006,Apple 1kg,Fruits & Vegetables,Important,1,180,135,0,2,False
+ITEM01136,ORD0357,PROD017,Dark Chocolate,Snacks,Premium/non-essential,3,199,140,0,0,False
+ITEM01137,ORD0357,PROD023,Toothpaste,Personal Care,Essential,1,110,85,2,0,False
+ITEM01138,ORD0358,PROD015,Chips,Snacks,Discretionary,1,30,20,0,0,False
+ITEM01139,ORD0358,PROD014,Cookies,Bakery,Discretionary,1,40,28,0,0,False
+ITEM01140,ORD0358,PROD008,Tomato 1kg,Fruits & Vegetables,Essential,2,35,25,1,0,False
+ITEM01141,ORD0359,PROD007,Onion 1kg,Fruits & Vegetables,Essential,1,40,30,0,2,False
+ITEM01142,ORD0359,PROD008,Tomato 1kg,Fruits & Vegetables,Essential,2,35,25,2,0,False
+ITEM01143,ORD0359,PROD017,Dark Chocolate,Snacks,Premium/non-essential,1,199,140,2,0,False
+ITEM01144,ORD0359,PROD005,Banana 1 dozen,Fruits & Vegetables,Essential,1,60,42,1,0,False
+ITEM01145,ORD0360,PROD002,Curd 400g,Dairy,Essential,2,45,37,3,0,False
+ITEM01146,ORD0360,PROD016,Namkeen 400g,Snacks,Discretionary,1,110,80,2,0,False
+ITEM01147,ORD0361,PROD003,Paneer 200g,Dairy,Important,2,95,76,0,0,False
+ITEM01148,ORD0362,PROD005,Banana 1 dozen,Fruits & Vegetables,Essential,1,60,42,0,0,False
+ITEM01149,ORD0362,PROD001,Milk 1L,Dairy,Essential,3,68,58,3,2,False
+ITEM01150,ORD0362,PROD014,Cookies,Bakery,Discretionary,1,40,28,0,2,False
+ITEM01151,ORD0362,PROD018,Cola 750ml,Beverages,Discretionary,2,45,32,0,0,False
+ITEM01152,ORD0362,PROD008,Tomato 1kg,Fruits & Vegetables,Essential,1,35,25,1,2,False
+ITEM01153,ORD0363,PROD001,Milk 1L,Dairy,Essential,2,68,58,0,0,False
+ITEM01154,ORD0363,PROD013,Bread,Bakery,Essential,2,50,38,2,2,False
+ITEM01155,ORD0363,PROD002,Curd 400g,Dairy,Essential,1,45,37,0,0,False
+ITEM01156,ORD0363,PROD007,Onion 1kg,Fruits & Vegetables,Essential,1,40,30,0,0,False
+ITEM01157,ORD0363,PROD021,Soap (pack of 4),Personal Care,Important,1,160,120,1,0,False
+ITEM01158,ORD0363,PROD005,Banana 1 dozen,Fruits & Vegetables,Essential,1,60,42,0,0,False
+ITEM01159,ORD0363,PROD016,Namkeen 400g,Snacks,Discretionary,3,110,80,0,0,False
+ITEM01160,ORD0364,PROD001,Milk 1L,Dairy,Essential,2,68,58,1,0,False
+ITEM01161,ORD0364,PROD008,Tomato 1kg,Fruits & Vegetables,Essential,2,35,25,0,0,False
+ITEM01162,ORD0364,PROD006,Apple 1kg,Fruits & Vegetables,Important,1,180,135,1,0,False
+ITEM01163,ORD0364,PROD014,Cookies,Bakery,Discretionary,1,40,28,3,0,False
+ITEM01164,ORD0365,PROD015,Chips,Snacks,Discretionary,1,30,20,0,0,False
+ITEM01165,ORD0365,PROD001,Milk 1L,Dairy,Essential,1,68,58,3,0,False
+ITEM01166,ORD0365,PROD022,Shampoo 340ml,Personal Care,Important,1,320,245,3,0,False
+ITEM01167,ORD0366,PROD003,Paneer 200g,Dairy,Important,3,95,76,0,0,False
+ITEM01168,ORD0366,PROD014,Cookies,Bakery,Discretionary,1,40,28,2,0,False
+ITEM01169,ORD0367,PROD015,Chips,Snacks,Discretionary,1,30,20,3,0,False
+ITEM01170,ORD0367,PROD005,Banana 1 dozen,Fruits & Vegetables,Essential,2,60,42,0,0,False
+ITEM01171,ORD0367,PROD001,Milk 1L,Dairy,Essential,1,68,58,0,0,False
+ITEM01172,ORD0368,PROD008,Tomato 1kg,Fruits & Vegetables,Essential,1,35,25,0,0,False
+ITEM01173,ORD0368,PROD004,Imported Cheese,Dairy,Premium/non-essential,2,450,340,2,0,False
+ITEM01174,ORD0369,PROD013,Bread,Bakery,Essential,3,50,38,0,1,False
+ITEM01175,ORD0369,PROD006,Apple 1kg,Fruits & Vegetables,Important,2,180,135,1,1,False
+ITEM01176,ORD0369,PROD016,Namkeen 400g,Snacks,Discretionary,1,110,80,2,0,False
+ITEM01177,ORD0370,PROD013,Bread,Bakery,Essential,2,50,38,1,1,False
+ITEM01178,ORD0371,PROD015,Chips,Snacks,Discretionary,2,30,20,0,0,False
+ITEM01179,ORD0371,PROD002,Curd 400g,Dairy,Essential,2,45,37,0,0,False
+ITEM01180,ORD0372,PROD018,Cola 750ml,Beverages,Discretionary,1,45,32,0,0,False
+ITEM01181,ORD0372,PROD011,Toor Dal 1kg,Staples,Important,1,160,136,2,0,False
+ITEM01182,ORD0373,PROD002,Curd 400g,Dairy,Essential,1,45,37,0,0,False
+ITEM01183,ORD0373,PROD001,Milk 1L,Dairy,Essential,1,68,58,0,0,False
+ITEM01184,ORD0373,PROD023,Toothpaste,Personal Care,Essential,1,110,85,0,0,False
+ITEM01185,ORD0374,PROD003,Paneer 200g,Dairy,Important,1,95,76,0,0,False
+ITEM01186,ORD0374,PROD012,Sunflower Oil 1L,Staples,Important,1,150,128,2,0,False
+ITEM01187,ORD0374,PROD001,Milk 1L,Dairy,Essential,2,68,58,0,1,False
+ITEM01188,ORD0375,PROD002,Curd 400g,Dairy,Essential,1,45,37,0,0,False
+ITEM01189,ORD0375,PROD008,Tomato 1kg,Fruits & Vegetables,Essential,1,35,25,3,0,False
+ITEM01190,ORD0375,PROD001,Milk 1L,Dairy,Essential,1,68,58,0,0,False
+ITEM01191,ORD0376,PROD015,Chips,Snacks,Discretionary,1,30,20,0,0,False
+ITEM01192,ORD0376,PROD013,Bread,Bakery,Essential,2,50,38,1,2,False
+ITEM01193,ORD0376,PROD010,Atta 5kg,Staples,Essential,1,280,245,2,0,False
+ITEM01194,ORD0377,PROD020,Cold Coffee,Beverages,Premium/non-essential,1,90,60,1,0,False
+ITEM01195,ORD0377,PROD009,Rice 5kg,Staples,Essential,2,420,365,0,0,False
+ITEM01196,ORD0377,PROD001,Milk 1L,Dairy,Essential,1,68,58,2,0,False
+ITEM01197,ORD0377,PROD005,Banana 1 dozen,Fruits & Vegetables,Essential,3,60,42,2,2,False
+ITEM01198,ORD0377,PROD013,Bread,Bakery,Essential,1,50,38,3,2,False
+ITEM01199,ORD0378,PROD018,Cola 750ml,Beverages,Discretionary,2,45,32,3,0,False
+ITEM01200,ORD0378,PROD005,Banana 1 dozen,Fruits & Vegetables,Essential,1,60,42,3,0,False
+ITEM01201,ORD0379,PROD002,Curd 400g,Dairy,Essential,1,45,37,3,1,False
+ITEM01202,ORD0379,PROD001,Milk 1L,Dairy,Essential,1,68,58,0,0,False
+ITEM01203,ORD0380,PROD002,Curd 400g,Dairy,Essential,1,45,37,3,0,False
+ITEM01204,ORD0381,PROD002,Curd 400g,Dairy,Essential,1,45,37,0,0,False
+ITEM01205,ORD0381,PROD006,Apple 1kg,Fruits & Vegetables,Important,1,180,135,0,0,False
+ITEM01206,ORD0382,PROD008,Tomato 1kg,Fruits & Vegetables,Essential,2,35,25,0,0,False
+ITEM01207,ORD0382,PROD013,Bread,Bakery,Essential,1,50,38,0,0,False
+ITEM01208,ORD0382,PROD005,Banana 1 dozen,Fruits & Vegetables,Essential,3,60,42,2,2,False
+ITEM01209,ORD0382,PROD007,Onion 1kg,Fruits & Vegetables,Essential,1,40,30,1,1,False
+ITEM01210,ORD0382,PROD022,Shampoo 340ml,Personal Care,Important,1,320,245,3,0,False
+ITEM01211,ORD0382,PROD010,Atta 5kg,Staples,Essential,1,280,245,3,0,False
+ITEM01212,ORD0383,PROD008,Tomato 1kg,Fruits & Vegetables,Essential,1,35,25,0,0,False
+ITEM01213,ORD0383,PROD013,Bread,Bakery,Essential,1,50,38,1,2,False
+ITEM01214,ORD0383,PROD012,Sunflower Oil 1L,Staples,Important,1,150,128,0,0,False
+ITEM01215,ORD0383,PROD014,Cookies,Bakery,Discretionary,3,40,28,2,0,False
+ITEM01216,ORD0384,PROD006,Apple 1kg,Fruits & Vegetables,Important,3,180,135,0,0,False
+ITEM01217,ORD0385,PROD001,Milk 1L,Dairy,Essential,2,68,58,0,0,False
+ITEM01218,ORD0385,PROD005,Banana 1 dozen,Fruits & Vegetables,Essential,1,60,42,1,1,False
+ITEM01219,ORD0386,PROD014,Cookies,Bakery,Discretionary,1,40,28,3,1,True
+ITEM01220,ORD0386,PROD008,Tomato 1kg,Fruits & Vegetables,Essential,2,35,25,0,0,False
+ITEM01221,ORD0386,PROD007,Onion 1kg,Fruits & Vegetables,Essential,1,40,30,0,1,False
+ITEM01222,ORD0386,PROD001,Milk 1L,Dairy,Essential,1,68,58,0,2,False
+ITEM01223,ORD0387,PROD021,Soap (pack of 4),Personal Care,Important,1,160,120,0,0,False
+ITEM01224,ORD0388,PROD008,Tomato 1kg,Fruits & Vegetables,Essential,2,35,25,0,0,False
+ITEM01225,ORD0388,PROD022,Shampoo 340ml,Personal Care,Important,1,320,245,2,0,False
+ITEM01226,ORD0388,PROD007,Onion 1kg,Fruits & Vegetables,Essential,3,40,30,2,0,False
+ITEM01227,ORD0389,PROD005,Banana 1 dozen,Fruits & Vegetables,Essential,1,60,42,1,0,True
+ITEM01228,ORD0389,PROD009,Rice 5kg,Staples,Essential,2,420,365,1,0,False
+ITEM01229,ORD0389,PROD013,Bread,Bakery,Essential,2,50,38,3,0,False
+ITEM01230,ORD0389,PROD018,Cola 750ml,Beverages,Discretionary,1,45,32,0,0,False
+ITEM01231,ORD0390,PROD001,Milk 1L,Dairy,Essential,2,68,58,3,0,False
+ITEM01232,ORD0391,PROD002,Curd 400g,Dairy,Essential,1,45,37,3,0,False
+ITEM01233,ORD0391,PROD023,Toothpaste,Personal Care,Essential,1,110,85,0,0,False
+ITEM01234,ORD0391,PROD013,Bread,Bakery,Essential,1,50,38,3,0,False
+ITEM01235,ORD0391,PROD018,Cola 750ml,Beverages,Discretionary,2,45,32,0,0,False
+ITEM01236,ORD0392,PROD003,Paneer 200g,Dairy,Important,1,95,76,0,0,True
+ITEM01237,ORD0392,PROD009,Rice 5kg,Staples,Essential,1,420,365,1,0,False
+ITEM01238,ORD0392,PROD001,Milk 1L,Dairy,Essential,1,68,58,1,1,False
+ITEM01239,ORD0392,PROD007,Onion 1kg,Fruits & Vegetables,Essential,1,40,30,0,0,False
+ITEM01240,ORD0393,PROD007,Onion 1kg,Fruits & Vegetables,Essential,1,40,30,3,0,False
+ITEM01241,ORD0393,PROD006,Apple 1kg,Fruits & Vegetables,Important,2,180,135,3,0,False
+ITEM01242,ORD0393,PROD016,Namkeen 400g,Snacks,Discretionary,1,110,80,2,0,False
+ITEM01243,ORD0394,PROD024,Face Wash,Personal Care,Premium/non-essential,1,250,170,1,0,False
+ITEM01244,ORD0394,PROD001,Milk 1L,Dairy,Essential,1,68,58,2,0,False
+ITEM01245,ORD0394,PROD023,Toothpaste,Personal Care,Essential,3,110,85,0,0,False
+ITEM01246,ORD0395,PROD012,Sunflower Oil 1L,Staples,Important,1,150,128,3,0,False
+ITEM01247,ORD0395,PROD006,Apple 1kg,Fruits & Vegetables,Important,2,180,135,0,1,False
+ITEM01248,ORD0395,PROD007,Onion 1kg,Fruits & Vegetables,Essential,1,40,30,1,0,False
+ITEM01249,ORD0396,PROD003,Paneer 200g,Dairy,Important,1,95,76,2,2,False
+ITEM01250,ORD0396,PROD001,Milk 1L,Dairy,Essential,1,68,58,2,0,False
+ITEM01251,ORD0396,PROD004,Imported Cheese,Dairy,Premium/non-essential,1,450,340,3,0,False
+ITEM01252,ORD0396,PROD012,Sunflower Oil 1L,Staples,Important,1,150,128,2,0,False
+ITEM01253,ORD0396,PROD009,Rice 5kg,Staples,Essential,2,420,365,2,0,False
+ITEM01254,ORD0397,PROD011,Toor Dal 1kg,Staples,Important,1,160,136,0,0,False
+ITEM01255,ORD0397,PROD008,Tomato 1kg,Fruits & Vegetables,Essential,3,35,25,2,2,False
+ITEM01256,ORD0397,PROD013,Bread,Bakery,Essential,1,50,38,0,0,False
+ITEM01257,ORD0398,PROD012,Sunflower Oil 1L,Staples,Important,2,150,128,0,0,False
+ITEM01258,ORD0398,PROD023,Toothpaste,Personal Care,Essential,1,110,85,3,0,False
+ITEM01259,ORD0398,PROD014,Cookies,Bakery,Discretionary,1,40,28,3,1,False
+ITEM01260,ORD0398,PROD008,Tomato 1kg,Fruits & Vegetables,Essential,1,35,25,0,0,False
+ITEM01261,ORD0399,PROD013,Bread,Bakery,Essential,1,50,38,3,0,False
+ITEM01262,ORD0400,PROD007,Onion 1kg,Fruits & Vegetables,Essential,3,40,30,0,1,False
+ITEM01263,ORD0400,PROD005,Banana 1 dozen,Fruits & Vegetables,Essential,1,60,42,1,2,False

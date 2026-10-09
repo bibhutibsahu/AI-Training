@@ -1,0 +1,19 @@
+baggage_id,airline,cabin_class,fare_type,cabin_baggage_kg,checkin_baggage_kg,max_pieces,extra_per_kg_inr,sports_equipment_allowed
+BG001,SkyIndia,Economy,Saver,7,15,1,500,No
+BG002,SkyIndia,Economy,Flexi,7,20,1,600,No
+BG003,SkyIndia,Premium Economy,Saver,7,20,2,500,No
+BG004,SkyIndia,Premium Economy,Flexi,7,25,2,600,No
+BG005,SkyIndia,Business,Saver,14,30,2,600,Yes
+BG006,SkyIndia,Business,Flexi,14,35,2,500,Yes
+BG007,BlueWings,Economy,Saver,7,15,1,600,No
+BG008,BlueWings,Economy,Flexi,7,20,1,600,No
+BG009,BlueWings,Premium Economy,Saver,7,20,2,500,No
+BG010,BlueWings,Premium Economy,Flexi,7,25,2,600,No
+BG011,BlueWings,Business,Saver,14,30,2,550,Yes
+BG012,BlueWings,Business,Flexi,14,35,2,600,Yes
+BG013,AirVista,Economy,Saver,7,15,1,500,No
+BG014,AirVista,Economy,Flexi,7,20,1,550,No
+BG015,AirVista,Premium Economy,Saver,7,20,2,550,No
+BG016,AirVista,Premium Economy,Flexi,7,25,2,600,No
+BG017,AirVista,Business,Saver,14,30,2,500,Yes
+BG018,AirVista,Business,Flexi,14,35,2,550,Yes
